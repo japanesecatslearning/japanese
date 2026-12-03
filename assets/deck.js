@@ -595,24 +595,20 @@
     allowManualPreview = false;
     isFlipped = false;
     if (randomOrderEnabled) {
+      const previousPosition = studyOrder.indexOf(currentIndex);
+      const removedBeforeOrAtCursor = studyOrder
+        .slice(0, previousPosition + 1)
+        .filter((index) => {
+          const card = cards[index];
+          return !(card.inScope && card.active
+            && card.id >= randomStartId && card.id <= randomEndId);
+        }).length;
       appendEligibleCardsToRandomOrder();
-      const orderPosition = studyOrder.indexOf(currentIndex);
-      if (orderPosition === -1) {
-        const nextEligibleIndex = studyOrder.find((index) => cards[index].inScope && cards[index].active);
-        if (nextEligibleIndex !== undefined) {
-          currentIndex = nextEligibleIndex;
-          render(true);
-          return;
-        }
-      } else {
-        for (let nextPosition = orderPosition + 1; nextPosition < studyOrder.length; nextPosition += 1) {
-          const nextIndex = studyOrder[nextPosition];
-          if (cards[nextIndex].inScope && cards[nextIndex].active) {
-            currentIndex = nextIndex;
-            render(true);
-            return;
-          }
-        }
+      const nextPosition = Math.max(0, previousPosition + 1 - removedBeforeOrAtCursor);
+      if (nextPosition < studyOrder.length) {
+        currentIndex = studyOrder[nextPosition];
+        render(true);
+        return;
       }
 
       createRandomOrder();
