@@ -31,6 +31,8 @@ illustrations, study controls, and saved progress; shared styling and study logi
   or press **R** to hear it again. Speech uses the browser's Japanese
   (`ja-JP`) voice when available and is skipped if speech synthesis is
   unsupported.
+- Use the **Pictures** switch to show or hide card illustrations. This choice
+  is shared across decks and saved in the browser.
 - After revealing an answer, use **Keep in Scope & Next** or **Deactivate /
   Memorized & Next**. The keyboard shortcuts are **1** or **→** to keep, and
   **2** or **Enter** to deactivate.

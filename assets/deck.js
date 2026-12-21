@@ -8,6 +8,7 @@
   const STORAGE_KEY = config.storageKey;
   const ORDER_STORAGE_KEY = config.orderStorageKey;
   const AUDIO_STORAGE_KEY = "est_jp_flashcards_audio_v1";
+  const PICTURES_STORAGE_KEY = "est_jp_flashcards_pictures_v1";
 
   document.body.innerHTML = `
   <div class="app">
@@ -27,6 +28,11 @@
           <input id="audio-toggle" type="checkbox" role="switch" aria-label="Japanese audio playback" title="Enable or disable Japanese pronunciation playback">
           <span class="random-order-track"></span>
           <span>Audio</span>
+        </label>
+        <label class="random-order-control">
+          <input id="pictures-toggle" type="checkbox" role="switch" aria-label="Card pictures" title="Show or hide card illustrations">
+          <span class="random-order-track"></span>
+          <span>Pictures</span>
         </label>
         <div class="random-range-control" aria-label="Random order card range">
           <label for="random-start-card">Start card
@@ -125,6 +131,7 @@
   let allowManualPreview = false;
   let randomOrderEnabled = false;
   let audioEnabled = false;
+  let picturesEnabled = true;
   let studyOrder = [];
   let previousRandomOrder = [];
   let randomStartId = INITIAL_CARDS[0].id;
@@ -134,6 +141,7 @@
   const activeCount = document.getElementById("active-count");
   const randomOrderToggle = document.getElementById("random-order-toggle");
   const audioToggle = document.getElementById("audio-toggle");
+  const picturesToggle = document.getElementById("pictures-toggle");
   const replayButton = document.getElementById("replay-button");
   const randomStartSelect = document.getElementById("random-start-card");
   const randomEndSelect = document.getElementById("random-end-card");
@@ -570,9 +578,16 @@
     readingAnswer.textContent = card.reading;
     particleAnswer.textContent = card.particles || "";
     particleAnswer.hidden = !card.particles;
-    const illustration = createAnimeIllustration(card);
-    frontIllustration.innerHTML = illustration;
-    answerIllustration.innerHTML = illustration;
+    frontIllustration.hidden = !picturesEnabled;
+    answerIllustration.hidden = !picturesEnabled;
+    if (picturesEnabled) {
+      const illustration = createAnimeIllustration(card);
+      frontIllustration.innerHTML = illustration;
+      answerIllustration.innerHTML = illustration;
+    } else {
+      frontIllustration.replaceChildren();
+      answerIllustration.replaceChildren();
+    }
     frontContent.hidden = isFlipped;
     backContent.hidden = !isFlipped;
     flipButton.hidden = isFlipped;
@@ -732,6 +747,14 @@
     }
   });
 
+  picturesToggle.addEventListener("change", () => {
+    picturesEnabled = picturesToggle.checked;
+    try {
+      window.localStorage.setItem(PICTURES_STORAGE_KEY, String(picturesEnabled));
+    } catch {}
+    renderMain();
+  });
+
   replayButton.addEventListener("click", () => {
     if (isFlipped && !studyArea.hidden) {
       speakJapanese(getJapaneseSpeechText(cards[currentIndex]));
@@ -780,7 +803,11 @@
   try {
     audioEnabled = window.localStorage.getItem(AUDIO_STORAGE_KEY) === "true";
   } catch {}
+  try {
+    picturesEnabled = window.localStorage.getItem(PICTURES_STORAGE_KEY) !== "false";
+  } catch {}
   audioToggle.checked = audioEnabled;
+  picturesToggle.checked = picturesEnabled;
   replayButton.disabled = !audioEnabled;
   render(true);
 })();
