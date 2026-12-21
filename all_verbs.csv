@@ -58,7 +58,7 @@
 57,出す,だす,"välja saatma, üle andma; (midagi) välja võtma; (midagi) sisse andma",を,Chapter 6 Kanji;Chapter 16 Words
 58,出せきする,しゅっせきする,osalema,,Chapter 6 Kanji
 59,分かる,わかる,aru saama,,Chapter 6 Kanji
-60,生まれる,うまれる,sündima,,Chapter 6 Kanji
+60,生まれる,うまれる,sündima,が,Chapter 6 Kanji
 61,生きている,いきている,elus olema,,Chapter 6 Kanji
 62,学ぶ,まなぶ,õppima,,Chapter 6 Kanji
 63,歌う,うたう,laulma,を,Chapter 7 Words;Chapter 11 Kanji
@@ -221,19 +221,19 @@
 220,考える,かんがえる,mõtlema; mõtlema; kaaluma,,Chapter 16 Kanji;Chapter 18 Words
 221,参(さん)考(にする),さんこうにする,"viitama, info allikana kasutama",,Chapter 16 Kanji
 222,運ぶ,はこぶ,"vedama, tassima; kandma ühest kohast teise, transportima",～を,Chapter 16 Kanji;Chapter 22 Words
-223,選ぶ,えらぶ,valima,,Chapter 17 Words
+223,選ぶ,えらぶ,valima,を,Chapter 17 Words
 224,髪をとかす,かみをとかす,juukseid kammima,,Chapter 17 Words
 225,お湯を沸かす,おゆをわかす,vett keetma,,Chapter 17 Words
-226,込む,こむ,rahvarohkeks muutuma,,Chapter 17 Words
+226,込む,こむ,rahvarohkeks muutuma,が,Chapter 17 Words
 227,宝くじに当たる,たからくじにあたる,lotoga võitma,,Chapter 17 Words
-228,脱ぐ,ぬぐ,riideid seljast võtma,,Chapter 17 Words
+228,脱ぐ,ぬぐ,riideid seljast võtma,を,Chapter 17 Words
 229,ひげをそる,ひげをそる,habet ajama,,Chapter 17 Words
-230,淹れる,いれる,"teed, kohvi vms valmistama",,Chapter 17 Words
-231,かぎをかける,かぎをかける,lukustama,,Chapter 17 Words
-232,足りる,たりる,piisama; piisavalt olema,,Chapter 17 Words
-233,慣れる,なれる,harjuma,,Chapter 17 Words
+230,淹れる,いれる,"teed, kohvi vms valmistama",を,Chapter 17 Words
+231,かぎをかける,かぎをかける,lukustama,に,Chapter 17 Words
+232,足りる,たりる,piisama; piisavalt olema,が,Chapter 17 Words
+233,慣れる,なれる,harjuma,に,Chapter 17 Words
 234,化粧する,けしょうする,meikima,,Chapter 17 Words
-235,就職する,しゅうしょくする,täiskohaga tööd saama,,Chapter 17 Words
+235,就職する,しゅうしょくする,täiskohaga tööd saama,firmasse に,Chapter 17 Words
 236,(ネクタイ)をする,(ネクタイ)をする,"kandma väikseid esemeid (nt lipsu, kella…)",～を,Chapter 17 Words
 237,離婚する,りこんする,lahutama,,Chapter 17 Words
 238,おめでとうございます,おめでとうございます,Palju õnne!,,Chapter 17 Words
@@ -376,7 +376,7 @@
 375,説明(する),せつめい(する),"selgitama, seletus",,Chapter 22 Kanji
 376,いなくなる,いなくなる,"(keegi) kaob, lahkub",～が,Chapter 23 Words
 377,お世話になる,おせわになる,(kellegi) hoole all olema,,Chapter 23 Words
-378,違う,ちがう,"erinema; vale olema; vale, erinema",～と;～が,Chapter 23 Words;Chapter 23 Kanji
+378,違う,ちがう,"erinema; vale olema; vale, erinema",～と (erinema); ～が (vale olema),Chapter 23 Words;Chapter 23 Kanji
 379,なくなる,なくなる,kadunud olema; kaduma,～が,Chapter 23 Words
 380,気に入る,きにいる,"(miski) meeldib, sobib",～が/を,Chapter 23 Words
 381,悪口を言う,わるぐちをいう,(kellestki) taga rääkima,,Chapter 23 Words
@@ -400,3 +400,4 @@
 399,強調する,きょうちょう(する),"rõhutama, rõhk",,Chapter 23 Kanji
 400,感じる,かんじる,tundma,,Chapter 23 Kanji
 401,感謝(しゃ)する,かんしゃする,"tänulik olema, tänama",,Chapter 23 Kanji
+402,お祈りする,おいのりする,palvetama,に,Manual

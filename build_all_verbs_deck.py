@@ -259,6 +259,34 @@ def main() -> None:
             existing_sources.append(source)
         existing["sources"] = ";".join(existing_sources)
 
+    particle_overrides = {
+        ("違う", "ちがう"): "～と (erinema); ～が (vale olema)",
+        ("選ぶ", "えらぶ"): "を",
+        ("込む", "こむ"): "が",
+        ("脱ぐ", "ぬぐ"): "を",
+        ("淹れる", "いれる"): "を",
+        ("生まれる", "うまれる"): "が",
+        ("かぎをかける", "かぎをかける"): "に",
+        ("足りる", "たりる"): "が",
+        ("慣れる", "なれる"): "に",
+        ("お祈りする", "おいのりする"): "に",
+        ("就職する", "しゅうしょくする"): "firmasse に",
+    }
+    for card in deduped.values():
+        key = (str(card["kanji"]), str(card["reading"]))
+        if key in particle_overrides:
+            card["particles"] = particle_overrides[key]
+
+    manual_key = ("お祈りする", "おいのりする")
+    if manual_key not in deduped:
+        deduped[manual_key] = {
+            "kanji": "お祈りする",
+            "reading": "おいのりする",
+            "estonian": "palvetama",
+            "particles": "に",
+            "sources": "Manual",
+        }
+
     output_cards: list[str] = []
     illustrations: list[str] = []
     for index, card in enumerate(deduped.values(), start=1):
