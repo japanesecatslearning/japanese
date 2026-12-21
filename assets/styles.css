@@ -509,6 +509,15 @@ button { color: inherit; }
   overflow-wrap: anywhere;
 }
 
+.source-answer {
+  margin: 8px 0 0;
+  color: #817588;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
 .tts-btn {
   margin-top: 12px;
   padding: 8px 14px;

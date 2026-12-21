@@ -8,6 +8,7 @@ illustrations, study controls, and saved progress; shared styling and study logi
 
 | Deck | File |
 | --- | --- |
+| All Verbs | [all_verbs.html](./all_verbs.html) |
 | Chapter 17 Kanji | [chapter17_kanji.html](./chapter17_kanji.html) |
 | Chapter 17 Words | [chapter17_words.html](./chapter17_words.html) |
 | Chapter 18 Kanji | [chapter18_kanji.html](./chapter18_kanji.html) |
@@ -22,6 +23,10 @@ illustrations, study controls, and saved progress; shared styling and study logi
 | Chapter 22 Words | [chapter22_words.html](./chapter22_words.html) |
 | Chapter 23 Kanji | [chapter23_kanji.html](./chapter23_kanji.html) |
 | Chapter 23 Words | [chapter23_words.html](./chapter23_words.html) |
+
+All Verbs combines deduplicated verb cards and verb phrases from chapters 1-23,
+with meanings kept separate when the Estonian gloss differs. Each answer shows
+all source decks the card came from, and any merged particle hints.
 
 ## Studying
 

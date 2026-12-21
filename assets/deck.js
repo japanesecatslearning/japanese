@@ -66,6 +66,7 @@
                 <p class="kanji" id="kanji-answer"></p>
                 <p class="reading" id="reading-answer"></p>
                 <p class="particle-answer" id="particle-answer" hidden></p>
+                <p class="source-answer" id="source-answer" hidden></p>
                 <button type="button" class="tts-btn" id="replay-button" aria-label="Replay Japanese pronunciation" disabled>🔊 Replay</button>
               </div>
               <div class="answer-illustration" id="answer-illustration"></div>
@@ -156,6 +157,7 @@
   const kanjiAnswer = document.getElementById("kanji-answer");
   const readingAnswer = document.getElementById("reading-answer");
   const particleAnswer = document.getElementById("particle-answer");
+  const sourceAnswer = document.getElementById("source-answer");
   const answerIllustration = document.getElementById("answer-illustration");
   const flipButton = document.getElementById("flip-button");
   const actions = document.getElementById("actions");
@@ -578,6 +580,8 @@
     readingAnswer.textContent = card.reading;
     particleAnswer.textContent = card.particles || "";
     particleAnswer.hidden = !card.particles;
+    sourceAnswer.textContent = card.sources ? `From: ${card.sources}` : "";
+    sourceAnswer.hidden = !card.sources;
     frontIllustration.hidden = !picturesEnabled;
     answerIllustration.hidden = !picturesEnabled;
     if (picturesEnabled) {

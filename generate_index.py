@@ -10,7 +10,7 @@ from urllib.parse import quote
 
 
 ROOT = Path(__file__).resolve().parent
-DECK_FILENAME_PATTERN = re.compile(r"chapter(\d+)_(kanji|words)\.html")
+DECK_FILENAME_PATTERN = re.compile(r"(?:chapter(\d+)_(kanji|words)|all_verbs)\.html")
 
 
 def extract_config_array(source: str, key: str) -> str | None:
@@ -48,17 +48,32 @@ def validate_decks(pages: list[Path]) -> None:
     for page in pages:
         filename_match = DECK_FILENAME_PATTERN.fullmatch(page.name)
         if not filename_match:
-            errors.append(f"{page.name}: filename must match chapter<N>_(kanji|words).html")
+            errors.append(f"{page.name}: filename must match chapter<N>_(kanji|words).html or all_verbs.html")
             continue
 
-        chapter, deck_type = filename_match.groups()
+        chapter_match = re.fullmatch(r"chapter(\d+)_(kanji|words)\.html", page.name)
+        if chapter_match:
+            chapter, deck_type = chapter_match.groups()
+            expected_title = f"Chapter {chapter} {deck_type.title()} · Estonian to Japanese Flashcards"
+            expected_heading = (
+                f"Estonian → Japanese · Chapter {chapter} Kanji"
+                if deck_type == "kanji"
+                else f"Chapter {chapter} Words"
+            )
+            expected_storage_keys = {
+                "storageKey": f"est_jp_flashcards_ch{chapter}_{deck_type}_v1",
+                "orderStorageKey": f"est_jp_flashcards_ch{chapter}_{deck_type}_order_v1",
+            }
+        else:
+            deck_type = "words"
+            expected_title = "All Verbs · Estonian to Japanese Flashcards"
+            expected_heading = "All Verbs"
+            expected_storage_keys = {
+                "storageKey": "est_jp_flashcards_all_verbs_v1",
+                "orderStorageKey": "est_jp_flashcards_all_verbs_order_v1",
+            }
+
         source = page.read_text(encoding="utf-8")
-        expected_title = f"Chapter {chapter} {deck_type.title()} · Estonian to Japanese Flashcards"
-        expected_heading = (
-            f"Estonian → Japanese · Chapter {chapter} Kanji"
-            if deck_type == "kanji"
-            else f"Chapter {chapter} Words"
-        )
 
         title_match = re.search(r"<title>(.*?)</title>", source, re.DOTALL)
         if not title_match or html.unescape(title_match.group(1).strip()) != expected_title:
@@ -77,10 +92,7 @@ def validate_decks(pages: list[Path]) -> None:
         if not heading_match or html.unescape(heading_match.group(1).strip()) != expected_heading:
             errors.append(f"{page.name}: DECK_CONFIG.heading must be {expected_heading!r}")
 
-        expected_storage_keys = {
-            "storageKey": f"est_jp_flashcards_ch{chapter}_{deck_type}_v1",
-            "orderStorageKey": f"est_jp_flashcards_ch{chapter}_{deck_type}_order_v1",
-        }
+
         for key_name, expected_key in expected_storage_keys.items():
             key_match = re.search(
                 rf'\b{key_name}:\s*"([^"]*)"',
@@ -155,6 +167,8 @@ def natural_key(value: str) -> list[int | str]:
 
 
 def page_title(path: Path) -> str:
+    if path.name == "all_verbs.html":
+        return "All Verbs"
     chapter = re.fullmatch(r"chapter[-_ ]?(\d+)(?:_(kanji|words))?", path.stem, re.IGNORECASE)
     if chapter:
         suffix = f" {chapter.group(2).title()}" if chapter.group(2) else ""
