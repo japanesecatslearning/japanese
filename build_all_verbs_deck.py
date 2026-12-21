@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import csv
 import html
 import re
 from pathlib import Path
@@ -17,37 +18,105 @@ def property_value(line: str, name: str) -> str:
 
 
 def is_verb(kanji: str, reading: str, estonian: str) -> bool:
-    japanese = reading or kanji
+    japanese = (reading or kanji).strip()
+    japanese_kanji = kanji.strip()
     est = estonian.lower()
 
+    numeral_text = bool(re.search(
+        r"(?:^|[^\w])(?:"
+        r"[\d]+(?:[.,]\d+)*(?:\s*(?:korda|protsenti|tuhat|miljon|miljard|sada|euro|jeeni|dollar))?|"
+        r"(?:sada|tuhat|miljon|miljard|kolmsada|nelisada|viissada|kuussada|"
+        r"seitsesada|kaheksasada|üheksasada)\b|"
+        r"(?:esimene|teine|kolmas|neljas|viies|kuu(?:es|te)|seitsmes|kaheksas|üheksas)|"
+        r"(?:euro|jeeni|dollar|protsent)[a-z]*\b)",
+        est,
+        re.IGNORECASE,
+    ))
+    numeral_japanese = bool(re.search(r"(?:[〇零一二三四五六七八九十百千万億兆]|ユーロ|円|[0-9])", japanese))
+    if numeral_text or numeral_japanese:
+        return False
+
+    clearly_actual_verbs = bool(re.search(
+        r"(?:手伝う|調べる|引っ越す|〜(?:を借りる|を建てる|が建つ|が足りる|を通る|に通う)|"
+        r"に代わって|急いで|比べて)",
+        japanese_kanji,
+    ))
+    if clearly_actual_verbs:
+        return True
+
+    verbal_construction = bool(re.search(
+        r"(?:する|される|できる|なる|くる|いる|ある|いく|ている|てある|てくる|ていく|"
+        r"ます|ました|ません|ませんでした|たい|ない|たくない|れる|られる|させる|せる|"
+        r"なければ|ばならない|ておく|てみる|てしまう|そうだ|ようだ|ようになる|[てで])$",
+        japanese,
+    ))
+    plain_verb = bool(re.search(r"(?:[うくぐすつぶむる])(?:（[^）]+）)?$", japanese))
+
+    adjective_or_predicate_marker = bool(re.search(r"(?:（な）|[～~]?[い]$|欲しい|嫌い|好き|大嫌い|大好き)", japanese_kanji))
+    if adjective_or_predicate_marker and not verbal_construction:
+        return False
+
+    false_japanese = (
+        r"^(?:"
+        r"ピリタ川|元日|今とし|山田さん|東|東口|東日本|おばあさん|車|母|父母|"
+        r"会社|毎とし|今年|来年|お正月|年|社長|入学|入社|駅員|サラリーマン|用事|"
+        r"初めて|留守(?:\(す\))?番|注意(?:\(する\))?|味そ|広島|〜回|〜君|彼|彼女|"
+        r"奥さん|ご主人|奥様|一年中|半年|去年|何度も|どこか|ここ|そこ|あそこ|"
+        r"同じ|いつ|いつも|さっき|最近|以前|今|昨日|今日|明日|朝|昼|夜|週末|"
+        r"何度も|のんびり|やっぱり|ただ|目上|心|心臓|無理な|無料|無〜|"
+        r"感謝(?:\(しゃ\))?|回答|合計|計画|生活|活動|散歩(?:\(する\))?|練習|特集|"
+        r"集中(?:\(する\))?|発明|発見|発表|表現(?:\(げん\))?|進歩|経験(?:\(する\))?|体験(?:\(する\))?|"
+        r"連続|手続き|題|話題|心配(?:\(ぱい\))?|宿泊(?:\(はく\))?|研究|質(問)?|訪問|"
+        r"留守番|駅前|案内|提案|心配|放送|記録|計画|用意|送金|最悪|"
+        r"横断(?:\(だん\))?歩道|比較(?:\(かく\))?|対比|化粧(?:\(-しょう\))?|違反|"
+        r"検(?:\(けん\))?査|審(?:\(しん\))?査|捜(?:\(そう\))?査|微笑む|"
+        r"黒い|大変な|汚い|きょうみがある|"
+        r"どうして|一人で|二人で|三人で|切手|〜まで|～まで|後で|右て|左て|あさって|"
+        r"～について|みんなで|ところで|このごろ|りょう手|両手|空手|〜に代わって〜|自分で|全て|"
+        r"おかげで|それで|工場|大工|最後に|終電|相手|最終回|思い出|家内|おめでとうございます|"
+        r"いらっしゃいませ|ようこそ|失礼しました|手|初めて|そして|[〜〜]"
+        r")"
+    )
+    if re.search(false_japanese, japanese_kanji) and not verbal_construction:
+        return False
+
+    false_estonian = (
+        r"(?:^|[,;\s])(firma|ettevõte|palgatöötaja|firma töötaja|"
+        r"vanaema|vanamemm|ema|isa|isa ja ema|mees|naine|laps|töötaja|president|"
+        r"nõ|jõgi|Hiroshima|Hiina|Jaapan|kohta|linna|riik|riigi|"
+        r"kool|jaam|kohvik|kontor|hotell|maja|tänav|rada|"
+        r"aasta|kuu|nädal|tund|päev|homme|täna|eile|eelmine|järgmine|esimene kord|"
+        r"mitu korda|praegu|siin|seal|kus|kuidas|miks|millal|palju|"
+        r"mina|sina|tema|meie|teie|nemad|kõik|iga|mõni|sama|miski|"
+        r"tiitel|pealkiri|teema|rida|ümbrus|"
+        r"nõusole|mure|hing|süda|elu|elamine|eelvalmistus|võrdlus|summa|"
+        r"rekord|üles märkimine|ringhääling|raha saatmine|täitma \(dokum|"
+        r"keeled|värvi|võimatu|võimalik|tasuta|ebamugav|raske|kerge|pikk|lühike|"
+        r"suur|väike|hea|halb|uus|vana|must|kurb|rõõm|vihane|pettunud|"
+        r"ikkagi|rahulikult|ruttamata|ainult|umbes|ka|ikka|üksi|kahekesi|kolmekesi|"
+        r"mõlemad käed|parem käsi|vasak käsi|mark|postmark|käsi|karate|tehas|ehitaja|"
+        r"kaaslane|vastane|partner|mälestus|meenutus|viimane rong|kõige viimane episood|"
+        r"kõige viimsena|tänu|seega|seetõttu|hiljem|ülehomme|seoses sellega|"
+        r"kõikidega koos|muideks|hetkel|viimasel ajal|miks|kuni|ise)\b"
+    )
+    if re.search(false_estonian, est, re.IGNORECASE) and not verbal_construction:
+        return False
+
+    if verbal_construction:
+        return True
+
     verbal_estonian = bool(re.search(
-        r"\b(?:olema|olev|olevat|tegema|teha|minema|minna|tulema|tull?a|"
-        r"käima|lähema|lähe[bm]|tule[bm]|saama|saab|saada|võima|võib|või[ad]|"
-        r"peama|peab|tohib|pidama|jääma|vajama|tundma|teadma|nägema|kuulma|"
-        r"rääkima|ütlema|lugema|kirjutama|õppima|õppida|küsima|mõtlema|"
-        r"otsima|leidma|leida|vajama|ostma|müüma|maksma|tegema|sööma|jooma|"
-        r"magama|töötama|seisma|istuma|põgenema|surema|sündima|abielluma|"
-        r"tajuma|meeldima|armastama|vihkama|kartma|looma|muutma|vahetama|"
-        r"näitama|seletama|kontrollima|kasutama|hakkama|lõppema|alustama|"
-        r"lõpetama|jutustama|koristama|pesema|kuivama|süüa|joosta|tunda|näha|"
-        r"kuulda|teada|tooma|viima|võtta|panema|panema|panna|siirduma)\b",
+        r"(?:olema|olev|olevat|tegema|teha|minema|minna|tulema|tulla|käima|"
+        r"saama|võima|peama|pidama|jääma|vajama|tundma|teadma|nägema|kuulma|"
+        r"rääkima|ütlema|lugema|kirjutama|õppima|küsima|mõtlema|otsima|leidma|"
+        r"ostma|müüma|maksma|sööma|jooma|magama|töötama|seisma|istuma|põgenema|"
+        r"surema|sündima|abielluma|armastama|vihkama|kartma|looma|muutma|vahetama|"
+        r"näitama|seletama|kontrollima|kasutama|hakkama|lõppema|alustama|lõpetama|"
+        r"koristama|pesema|kuivama|tooma|viima|võtta|panema|panna|siirduma|"
+        r"[\wäöõü]+(?:ma|da|ta)\b)",
         est,
     ))
-    if verbal_estonian:
-        return True
-
-    if re.search(r"\b[\wäöõü]+(?:ma|da|ta)\b", est) and not re.fullmatch(r"(?:ema|maa|tema|sõnada)", est):
-        return True
-
-    construction = (
-        "する" in japanese or "なる" in japanese or "くる" in japanese
-        or "いる" in japanese or "ある" in japanese
-        or re.search(r"(?:する|なる|くる|いる|ある)$", japanese) is not None
-    )
-    if construction:
-        return True
-
-    return False
+    return verbal_estonian
 
 
 def illustration_for(kanji: str, reading: str, estonian: str) -> dict[str, str]:
@@ -224,6 +293,20 @@ def main() -> None:
 
     deck = template.replace("{cards}", ",\n".join(output_cards)).replace("{illustrations}", ",\n".join(illustrations))
     (ROOT / "all_verbs.html").write_text(deck, encoding="utf-8")
+
+    with (ROOT / "all_verbs.csv").open("w", encoding="utf-8-sig", newline="") as csv_file:
+        writer = csv.writer(csv_file)
+        writer.writerow(["id", "japanese", "reading", "estonian", "particles", "sources"])
+        for index, card in enumerate(deduped.values(), start=1):
+            writer.writerow([
+                index,
+                card["kanji"],
+                card["reading"],
+                card["estonian"],
+                card["particles"],
+                card["sources"],
+            ])
+
     print(f"Source verb candidates: {len(cards)}")
     print(f"Deduplicated cards: {len(deduped)}")
     print(f"Duplicates removed: {len(cards) - len(deduped)}")
