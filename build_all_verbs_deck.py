@@ -222,7 +222,7 @@ def main() -> None:
 </html>
 '''
 
-    deck = template.replace("{cards}", "\n".join(output_cards)).replace("{illustrations}", "\n".join(illustrations))
+    deck = template.replace("{cards}", ",\n".join(output_cards)).replace("{illustrations}", ",\n".join(illustrations))
     (ROOT / "all_verbs.html").write_text(deck, encoding="utf-8")
     print(f"Source verb candidates: {len(cards)}")
     print(f"Deduplicated cards: {len(deduped)}")
