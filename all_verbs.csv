@@ -21,428 +21,382 @@
 20,待つ,まつ,ootama; midagi/kedagi ootama,を;～を,Chapter 4 Words;Chapter 22 Kanji
 21,わかる,わかる,"aru saama, mõistma",が,Chapter 4 Words
 22,いる,いる,olema (elus); vajama,に;が,Chapter 4 Words;Chapter 8 Words
-23,どうして,どうして,miks,,Chapter 4 Words
-24,一人で,ひとりで,üksi,,Chapter 4 Kanji
-25,二人で,ふたりで,kahekesi,,Chapter 4 Kanji
-26,三人で,さんにんで,kolmekesi,,Chapter 4 Kanji
-27,上る（上ります）,のぼる（のぼります）,üles minema,,Chapter 4 Kanji
-28,切手,きって,mark; postmark,,Chapter 5 Words;Chapter 14 Kanji
-29,つまらない,つまらない,igav,,Chapter 5 Words
-30,泳ぐ,およぐ,ujuma,,Chapter 5 Words
-31,乗る,のる,"sõitma; [sõidukile] minema; sõidukiga sõitma, sõidukisse istuma",に,Chapter 5 Words;Chapter 14 Kanji
-32,やる,やる,"tegema, läbi viima; andma loomadele, taimedele või noorematele; NB! tegema",を;～を,Chapter 5 Words;Chapter 21 Words
-33,出かける,でかける,välja minema,,Chapter 5 Words
-34,〜まで,〜まで,kuni,,Chapter 5 Words
-35,見える,みえる,"nähtav olema, näha olema; nähtav olema",が,Chapter 5 Kanji;Chapter 15 Words
-36,遊ぶ,あそぶ,mängima; aega veetma,,Chapter 6 Words
-37,急ぐ,いそぐ,kiirustama,,Chapter 6 Words;Chapter 14 Kanji
-38,お風呂に入る,おふろにはいる,vanni minema,に,Chapter 6 Words
-39,返す,かえす,tagastama,に; を,Chapter 6 Words
-40,消す,けす,kinni panema; kustutama,を,Chapter 6 Words
-41,死ぬ,しぬ,surema,,Chapter 6 Words;Chapter 14 Kanji
-42,座る,すわる,istuma,に,Chapter 6 Words
-43,立つ,たつ,"püsti seisma; seisma, püsti seisma",,Chapter 6 Words;Chapter 10 Kanji
-44,タバコを吸う,たばこをすう,suitsetama,を,Chapter 6 Words
-45,使う,つかう,kasutama,を,Chapter 6 Words;Chapter 12 Kanji
-46,手伝う,てつだう,aitama,を,Chapter 6 Words
-47,入る,はいる,"sisenema; sissnema, sisse astuma",に,Chapter 6 Words;Chapter 7 Kanji
-48,持つ,もつ,"kandma; hoidma; kaasas olema, omama, hoidma",を,Chapter 6 Words;Chapter 10 Kanji
-49,休む,やすむ,puuduma; puhkama,を,Chapter 6 Words;Chapter 8 Kanji
-50,開ける,あける,avama,を,Chapter 6 Words
-51,教える,おしえる,"õpetama, juhendama; õpetama, ütlema/seletama",に;を,Chapter 6 Words;Chapter 16 Kanji
-52,降りる,おりる,maha tulema,を,Chapter 6 Words
-53,借りる,かりる,laenama,に; を,Chapter 6 Words
-54,閉める,しめる,sulgema,,Chapter 6 Words
-55,シャワーを浴びる,シャワーをあびる,dušši alla minema,を,Chapter 6 Words
-56,つける,つける,tööle panema; sisse lülitama,を,Chapter 6 Words
-57,電話をかける,でんわをかける,helistama,に,Chapter 6 Words
-58,忘れる,わすれる,unustama; maha jätma,を,Chapter 6 Words;Chapter 22 Kanji
-59,電話する,でんわする,helistama,に,Chapter 6 Words;Chapter 8 Words
-60,連れてくる,つれてくる,(inimest) kaasa tooma/võtma,を,Chapter 6 Words
-61,持ってくる,もってくる,(asja) kaasa tooma/võtma,を,Chapter 6 Words
-62,後で,あとで,hiljem,,Chapter 6 Words;Chapter 9 Kanji
-63,～まで,～まで,kuni,,Chapter 6 Words
-64,出る,でる,"väljuma; tulema, ilmuma",に;を,Chapter 6 Kanji;Chapter 9 Words
-65,出す,だす,"välja saatma, üle andma; (midagi) välja võtma; (midagi) sisse andma",を,Chapter 6 Kanji;Chapter 16 Words
-66,出せきする,しゅっせきする,osalema,,Chapter 6 Kanji
-67,右て,みぎて,parem käsi,,Chapter 6 Kanji
-68,左て,ひだりて,vasak käsi,,Chapter 6 Kanji
-69,分かる,わかる,aru saama,,Chapter 6 Kanji
-70,生まれる,うまれる,sündima,,Chapter 6 Kanji
-71,生きている,いきている,elus olema,,Chapter 6 Kanji
-72,学ぶ,まなぶ,õppima,,Chapter 6 Kanji
-73,歌う,うたう,laulma,を,Chapter 7 Words;Chapter 11 Kanji
-74,かぶる,かぶる,pähe panema,を,Chapter 7 Words
-75,かぶっている,かぶっている,(peas) kandma,,Chapter 7 Words
-76,知る,しる,teadma,を,Chapter 7 Words
-77,知っています,しっています,Ma tean.,,Chapter 7 Words
-78,知りません,しりません,Ma ei tea.,,Chapter 7 Words
-79,住む,すむ,elama,,Chapter 7 Words
-80,住んでいる,すんでいる,elama (jätkuvalt); elama,,Chapter 7 Words;Chapter 9 Kanji;Chapter 10 Kanji
-81,はく,はく,jalga panema,を,Chapter 7 Words
-82,はいている,はいている,(jalas) kandma,,Chapter 7 Words
-83,太る,ふとる,(kaalust) juurde võtma,,Chapter 7 Words
-84,太っています,ふとっています,paks olema,,Chapter 7 Words
-85,かける,かける,"(prille, ehteid) kandma; istuma",を;～に,Chapter 7 Words;Chapter 19 Words
-86,着る,きる,selga panema,を,Chapter 7 Words;Chapter 13 Kanji
-87,着ている,きている,kandma (ülevalpool vööd),,Chapter 7 Words
-88,勤める,つとめる,(kellegi) jaoks töötama,に,Chapter 7 Words
-89,やせる,やせる,(kaalust) alla võtma,,Chapter 7 Words
-90,やせています,やせています,kõhn olema,,Chapter 7 Words
-91,結婚する,けっこんする,abielluma,と,Chapter 7 Words
-92,結婚している,けっこんしている,abielus olema,,Chapter 7 Words
-93,入れる,いれる,sisse panema; (midagi) sisse panema,を;に,Chapter 7 Kanji;Chapter 16 Words
-94,あさって,あさって,ülehomme,,Chapter 8 Words
-95,雨が降る,あめがふる,sajab vihma,,Chapter 8 Words
-96,洗う,あらう,pesema,を,Chapter 8 Words
-97,言う,いう,ütlema,,Chapter 8 Words;Chapter 8 Kanji
-98,遅くなる,おそくなる,hilinema,,Chapter 8 Words
-99,思う,おもう,mõtlema; arvama,,Chapter 8 Words;Chapter 8 Kanji
-100,切る,きる,lõikama,を,Chapter 8 Words;Chapter 14 Kanji
-101,作る,つくる,"tegema; valmistama, tegema",を,Chapter 8 Words;Chapter 8 Kanji
-102,持っていく,もっていく,midagi võtma,を,Chapter 8 Words
-103,じろじろ見る,じろじろみる,"vahtima, vaatama",を,Chapter 8 Words
-104,捨てる,すてる,ära viskama,を,Chapter 8 Words
-105,始める,はじめる,alustama,を,Chapter 8 Words
-106,運転する,うんてんする,sõitma,を,Chapter 8 Words
-107,洗濯する,せんたくする,pesu pesema,を,Chapter 8 Words
-108,掃除する,そうじする,koristama,を,Chapter 8 Words
-109,料理する,りょうりする,süüa tegema,,Chapter 8 Words
-110,～について,～について,seoses sellega,,Chapter 8 Words
-111,みんなで,みんなで,kõikidega koos,,Chapter 8 Words
-112,聞こえる,きこえる,kuulma; kuuldav olema,～が,Chapter 8 Kanji;Chapter 20 Words
-113,薬を飲む,くすりをのむ,ravimeid võtma,,Chapter 9 Words
-114,踊る,おどる,tantsima,,Chapter 9 Words
-115,人気がある,にんきがある,populaarne olema,,Chapter 9 Words
-116,弾く,ひく,mängima keelpilli või klaverit,を,Chapter 9 Words
-117,もらう,もらう,kelleltki saama,を,Chapter 9 Words
-118,覚える,おぼえる,meelde jätma,を,Chapter 9 Words
-119,運動する,うんどうする,trenni tegema,,Chapter 9 Words
-120,散歩する,さんぽする,jalutama minema,,Chapter 9 Words
-121,ところで,ところで,muideks,,Chapter 9 Words
-122,少ない,すくない,vähe; vähene; vähe,,Chapter 9 Kanji;Chapter 17 Words
-123,知っている,しっている,teadma,,Chapter 9 Kanji
-124,来ます,きます,tulema,,Chapter 9 Kanji
-125,来ない,こない,ei tule,,Chapter 9 Kanji
-126,来た,きた,tulema (minevik),,Chapter 9 Kanji
-127,冷たい,つめたい,"külm (asi, inimene)",,Chapter 10 Words
-128,かかる,かかる,"kuluma (aeg, raha)",,Chapter 10 Words
-129,泊まる,とまる,"peatuma, ööbima (hotellis jne)",に,Chapter 10 Words
-130,なる,なる,"saama, muutuma",,Chapter 10 Words
-131,払う,はらう,"maksma; maksma, harjaga pühkima",を,Chapter 10 Words;Chapter 20 Kanji
-132,決める,きめる,otsustama,を,Chapter 10 Words
-133,旅行する,りょこうする,reisima,,Chapter 10 Words
-134,練習する,れんしゅうする,harjutama,を,Chapter 10 Words
-135,歩いて,あるいて,jala,,Chapter 10 Words
-136,どうやって,どうやって,"kuidas, mis viisil",,Chapter 10 Words
-137,早く,はやく,"midagi kiiresti, vara tegema",,Chapter 10 Words
-138,売る,うる,müüma,を,Chapter 10 Kanji;Chapter 15 Words
-139,持って来る,もってくる,asju tooma,,Chapter 10 Kanji
-140,持って行く,もっていく,asju viima,,Chapter 10 Kanji
-141,手,て,käsi,,Chapter 10 Kanji
-142,うそをつく,うそをつく,valetama,,Chapter 11 Words
-143,飼う,かう,omama (looma),を,Chapter 11 Words
-144,サボる,サボる,tunde üle laskma,を,Chapter 11 Words
-145,取る,とる,"võtma (loenguid), saama (hindeid)",を,Chapter 11 Words
-146,習う,ならう,õppima,を;～を,Chapter 11 Words;Chapter 17 Kanji
-147,登る,のぼる,ronima,に,Chapter 11 Words
-148,働く,はたらく,töötama,,Chapter 11 Words;Chapter 12 Kanji
-149,疲れる,つかれる,väsima ära,,Chapter 11 Words
-150,やめる,やめる,lõpetama,を,Chapter 11 Words
-151,けんかする,けんかする,"kaklema, vaidlema",,Chapter 11 Words
-152,紹介する,しょうかいする,tutvustama,,Chapter 11 Words
-153,ダイエットする,ダイエットする,dieedile minema,,Chapter 11 Words
-154,遅刻する,ちこくする,hilinema (kohtumisele),に,Chapter 11 Words
-155,留学する,りゅうがくする,välismaal õppima,に,Chapter 11 Words
-156,そして,そして,ja siis...,,Chapter 11 Words
-157,りょう手,りょうて,mõlemad käed,,Chapter 11 Kanji
-158,痛い,いたい,"valus, valulik; valus",,Chapter 12 Words;Chapter 20 Kanji
-159,歩く,あるく,jalutama; mida mööda käima; kõndima,～を,Chapter 12 Words;Chapter 17 Kanji;Chapter 20 Words
-160,風邪をひく,かぜをひく,külmetuma,,Chapter 12 Words
-161,興味がある,きょうみがある,huvi tundma,,Chapter 12 Words
-162,なくす,なくす,kaotama,を,Chapter 12 Words
-163,熱がある,ねつがある,palavikus olema,,Chapter 12 Words
-164,咳が出る,せきがでる,köha olema,,Chapter 12 Words
-165,別れる,わかれる,"lahku minema, eraldi minema; lahku minema",と,Chapter 12 Words;Chapter 12 Kanji
-166,緊張する,きんちょうする,närviline olema,,Chapter 12 Words
-167,心配する,しんぱいする,muretsema,,Chapter 12 Words
-168,元気がない,げんきがない,ei näe hea välja,,Chapter 12 Words
-169,初めて,はじめて,esimest korda,,Chapter 12 Words;Chapter 21 Kanji
-170,起こす,おこす,üles ajama; (kedagi) üles äratama,を,Chapter 12 Kanji;Chapter 16 Words
-171,",起こる",おこる,juhtuma,,Chapter 12 Kanji
-172,動く,うごく,"liikuma, töötama (asi)",,Chapter 12 Kanji
-173,連れて帰る,つれてかえる,koju viima (inimest),,Chapter 12 Kanji
-174,空手,からて,karate,,Chapter 13 Words;Chapter 13 Kanji
-175,編む,あむ,kuduma,を,Chapter 13 Words
-176,貸す,かす,laenama; üürima; välja laenama,に;を,Chapter 13 Words;Chapter 16 Words;Chapter 18 Kanji
-177,頑張る,がんばる,püüdma (anda endast parimat),,Chapter 13 Words
-178,泣く,なく,nutma,,Chapter 13 Words
-179,磨く,みがく,(hambaid) pesema; poleerima,を,Chapter 13 Words
-180,約束を守る,やくそくをまもる,lubadust hoidma,,Chapter 13 Words
-181,感動する,かんどうする,liigutatud olema; südant liigutatud olema [liigutatud olema],に,Chapter 13 Words;Chapter 23 Kanji
-182,いらっしゃいます,いらっしゃいます,(keegi) on kohal/kodus (viisakas),,Chapter 13 Words
-183,〜と申します,〜ともうします,minu nimi on (viisakas),,Chapter 13 Words
-184,体いく,たいいく,kehaline kasvatus,,Chapter 13 Kanji
-185,空ける,あける,(istekohta) vabastama,,Chapter 13 Kanji
-186,空く,あく,(istekohta) vabaks minema,,Chapter 13 Kanji
-187,着く,つく,saabuma; jõudma,に,Chapter 13 Kanji;Chapter 15 Words
-188,送る,おくる,"saatma; (kedagi) kõndima/autoga viima, saatma","に;を;inimene を, koht まで",Chapter 14 Words;Chapter 19 Words;Chapter 21 Kanji
-189,似合う,にあう,(kellelegi) sobima,が,Chapter 14 Words
-190,あきらめる,あきらめる,alla andma,を,Chapter 14 Words
-191,あげる,あげる,(kellelegi) andma,に; を,Chapter 14 Words
-192,くれる,くれる,(mulle) andma,に; を,Chapter 14 Words
-193,できる,できる,valmima,が,Chapter 14 Words
-194,相談する,そうだんする,konsulteerima,に,Chapter 14 Words
-195,プロポーズする,プロポーズする,abielu ettepanekut tegema,に,Chapter 14 Words
-196,注意する,ちゅういする,"hoiatama; ette vaatama; ettevaatlik olema, hoiatust andma",に,Chapter 14 Words;Chapter 19 Words
-197,〜に代わって〜,にかわって,"kelle, mille asemel",,Chapter 14 Kanji
-198,急いで,いそいで,kiiresti,,Chapter 14 Kanji
-199,乗車,じょうしゃ,sõidukile sisse astuma,,Chapter 14 Kanji
-200,当たる,あたる,palliga pihta saama,,Chapter 14 Kanji
-201,下ろす,おろす,(raha) välja võtma,を,Chapter 15 Words
-202,描く,かく,joonistama; maalima,を,Chapter 15 Words
-203,探す,さがす,otsima,を,Chapter 15 Words
-204,誘う,さそう,(kuskile) kutsuma,を,Chapter 15 Words
-205,しゃべる,しゃべる,jutustama,,Chapter 15 Words
-206,付き合う,つきあう,kohtuma; seltsiks olema,と; に,Chapter 15 Words
-207,保険に入る,ほけんにはいる,kindlustust ostma,に,Chapter 15 Words
-208,気を付ける,きをつける,ettevaatlik olema,に,Chapter 15 Words
-209,調べる,しらべる,(millegi kohta) uurima; uurima,を,Chapter 15 Words;Chapter 23 Kanji
-210,観光する,かんこうする,vaatamisväärsustega tutvuma,,Chapter 15 Words
-211,卒業する,そつぎょうする,lõpetama,を,Chapter 15 Words
-212,予約する,よやくする,"reserveerima, broneerima",を,Chapter 15 Words
-213,参加する,さんかする,osalema,に,Chapter 15 Words
-214,発表する,はっぴょうする,"esitlust tegema; esitlus, esitama",～について,Chapter 15 Words;Chapter 17 Kanji
-215,楽しみです,たのしみです,ootama jääma; ei jõua ära oodata,,Chapter 15 Words
-216,死体,したい,surnukeha,,Chapter 15 Kanji
-217,注ぐ,そそぐ,valama,,Chapter 15 Kanji
-218,運(うん)転(する),うんてんする,sõidukit juhtima,,Chapter 15 Kanji
-219,転がる,ころがる,veerema,,Chapter 15 Kanji
-220,転ぶ,ころぶ,ümber kukkuma; maha kukkuma,,Chapter 15 Kanji;Chapter 18 Words
-221,〜を借りる,かりる,"laenutama, laenu võtma",,Chapter 15 Kanji
-222,走る,はしる,"jooksma, sõiduk sõidab; jooksma",,Chapter 15 Kanji;Chapter 22 Words
-223,〜を建てる,たてる,ehitama,,Chapter 15 Kanji
-224,〜が建つ,たつ,(hoonet/maja) valmima,,Chapter 15 Kanji
-225,〜が足りる,たりる,piisav olema,,Chapter 15 Kanji
-226,〜を通る,とおる,läbi minema,,Chapter 15 Kanji
-227,〜に通う,かよう,tööl/koolis/trennis käima,,Chapter 15 Kanji
-228,汚い,きたない,"räpane, must",,Chapter 16 Words
-229,おごる,おごる,(kellelegi) välja tegema,に; を,Chapter 16 Words
-230,落ち込む,おちこむ,masendusse langema,,Chapter 16 Words
-231,困る,こまる,raskustes olema,,Chapter 16 Words
-232,連れていく,つれていく,(kedagi kuskile) viima,を; に,Chapter 16 Words
-233,直す,なおす,parandama,を,Chapter 16 Words
-234,道に迷う,みちにまよう,ära eksima,,Chapter 16 Words
-235,見つかる,みつかる,leitud olema,が,Chapter 16 Words
-236,迎えに行く,むかえにいく,vastu minema; (kellelegi) järele minema,まで/に;を,Chapter 16 Words;Chapter 22 Words
-237,訳す,やくす,tõlkima,を; に,Chapter 16 Words
-238,笑う,わらう,naerma,,Chapter 16 Words;Chapter 20 Kanji
-239,アイロンをかける,アイロンをかける,triikima,に,Chapter 16 Words
-240,集める,あつめる,koguma; midagi koguma,を;～を,Chapter 16 Words;Chapter 17 Kanji
-241,乗り遅れる,のりおくれる,"(bussist, rongist, vms) maha jääma; transpordist maha jääma",に,Chapter 16 Words;Chapter 21 Kanji
-242,見せる,みせる,näitama,を,Chapter 16 Words
-243,朝寝坊する,あさねぼうする,üle magama,,Chapter 16 Words
-244,案内する,あんないする,ringi näitama,を,Chapter 16 Words
-245,説明する,せつめいする,"selgitama, seletama",,Chapter 16 Words
-246,迎えに来る,むかえにくる,järgi tulema,まで/に; を,Chapter 16 Words
-247,失礼します,しつれいします,"Vabandage.; Vabandust, et segan.",,Chapter 16 Words
-248,自分で,じぶんで,ise,,Chapter 16 Words
-249,全て,すべて,kõik,,Chapter 16 Kanji
-250,〜以内(ない),いない,"sees, ~ jooksul",,Chapter 16 Kanji
-251,考える,かんがえる,mõtlema; mõtlema; kaaluma,,Chapter 16 Kanji;Chapter 18 Words
-252,参(さん)考(にする),さんこうにする,"viitama, info allikana kasutama",,Chapter 16 Kanji
-253,屋内(ない),おくない,siseruum,,Chapter 16 Kanji
-254,運ぶ,はこぶ,"vedama, tassima; kandma ühest kohast teise, transportima",～を,Chapter 16 Kanji;Chapter 22 Words
-255,選ぶ,えらぶ,valima,,Chapter 17 Words
-256,髪をとかす,かみをとかす,juukseid kammima,,Chapter 17 Words
-257,お湯を沸かす,おゆをわかす,vett keetma,,Chapter 17 Words
-258,込む,こむ,rahvarohkeks muutuma,,Chapter 17 Words
-259,宝くじに当たる,たからくじにあたる,lotoga võitma,,Chapter 17 Words
-260,脱ぐ,ぬぐ,riideid seljast võtma,,Chapter 17 Words
-261,ひげをそる,ひげをそる,habet ajama,,Chapter 17 Words
-262,淹れる,いれる,"teed, kohvi vms valmistama",,Chapter 17 Words
-263,かぎをかける,かぎをかける,lukustama,,Chapter 17 Words
-264,足りる,たりる,piisama; piisavalt olema,,Chapter 17 Words
-265,慣れる,なれる,harjuma,,Chapter 17 Words
-266,化粧する,けしょうする,meikima,,Chapter 17 Words
-267,就職する,しゅうしょくする,täiskohaga tööd saama,,Chapter 17 Words
-268,(ネクタイ)をする,(ネクタイ)をする,"kandma väikseid esemeid (nt lipsu, kella…)",～を,Chapter 17 Words
-269,離婚する,りこんする,lahutama,,Chapter 17 Words
-270,おめでとうございます,おめでとうございます,Palju õnne!,,Chapter 17 Words
-271,比べて,くらべて,võrreldes...,～に,Chapter 17 Words
-272,よると,よると,X’i andmetel; kui uskuda X’i,～に,Chapter 17 Words
-273,結ぶ,むすぶ,kinni siduma,～を; ～と,Chapter 17 Kanji
-274,結婚(する),けっこん(する),kellega abielluma,～と,Chapter 17 Kanji
-275,離婚(する),りこん(する),kellega lahutama,～と,Chapter 17 Kanji
-276,発明する,はつめいする,"leiutis, leiutama",～を,Chapter 17 Kanji
-277,発見する,はっけんする,"avastus, avastama",～を,Chapter 17 Kanji
-278,表す,あらわす,väljendama,～を,Chapter 17 Kanji
-279,活用する,かつようする,"ümber tegema, uuesti kasutama, käänama, käänded",,Chapter 17 Kanji
-280,活気がある/ない,かっきがある/ない,elujõukas olema/mitte,,Chapter 17 Kanji
-281,写す,うつす,kopeerima,～を,Chapter 17 Kanji
-282,写る,うつる,kopeeruma,～が,Chapter 17 Kanji
-283,描(びょう)写する,びょうしゃする,"kirjeldama, kirjeldus",,Chapter 17 Kanji
-284,進む,すすむ,"edasi minema, edasi liikuma",,Chapter 17 Kanji
-285,進める,すすめる,"edasi liigutama, edasi panema, edasi viima (plaanid)",,Chapter 17 Kanji
-286,謝る,あやまる,vabandama,～に,Chapter 18 Words
-287,押す,おす,vajutama; suruma,～を,Chapter 18 Words
-288,落とす,おとす,kukutama (midagi),～を,Chapter 18 Words
-289,壊す,こわす,(midagi) lõhkuma,～を,Chapter 18 Words
-290,咲く,さく,õitsema,～が,Chapter 18 Words
-291,助かる,たすかる,päästetud olema,,Chapter 18 Words
-292,頼む,たのむ,küsima (teenet),"inimene に, ～を",Chapter 18 Words
-293,つく,つく,"(miski) läheb käima, sisse",～が,Chapter 18 Words
-294,汚す,よごす,ära määrima,～を,Chapter 18 Words
-295,片付ける,かたづける,korda tegema,～を,Chapter 18 Words
-296,壊れる,こわれる,(miski) puruneb,～が,Chapter 18 Words
-297,汚れる,よごれる,määrduma,～が,Chapter 18 Words
-298,注文する,ちゅうもんする,tellimust esitama,～を,Chapter 18 Words
-299,おかげで,おかげで,tänu ...,～の,Chapter 18 Words
-300,お先に失礼します,おさきにしつれいします,Vabandage mind (et lahkun varem),,Chapter 18 Words
-301,どうしよう,どうしよう,Mida ma/me peaks tegema?,,Chapter 18 Words
-302,努(ど)力,どりょく(する),pingutama,,Chapter 18 Kanji
-303,協(きょう)力,きょうりょく(する),koostööd tegema,,Chapter 18 Kanji
-304,試す,ためす,"proovima, katsetama",,Chapter 18 Kanji
-305,経(けい)験(する),けいけん(する),"koegemus, kogema",,Chapter 18 Kanji
-306,終わる,おわる,lõppema,,Chapter 18 Kanji
-307,終わりにする,おわりにする,lõpetama,,Chapter 18 Kanji
-308,怒る,おこる,vihastama,,Chapter 19 Words;Chapter 23 Kanji
-309,お休みになる,おやすみになる,austav ねる,,Chapter 19 Words
-310,決まる,きまる,otsustatud olema,～が,Chapter 19 Words
-311,ご覧になる,ごらんになる,austav みる,,Chapter 19 Words
-312,知り合う,しりあう,tutvuma (kellegagi),～と,Chapter 19 Words
-313,引っ越す,ひっこす,kolima (teise kohta),～に,Chapter 19 Words
-314,呼ぶ,よぶ,"hüüdma (kellegi nime), kutsuma (inimest üritusele)","nime ～を, inimest ～を, üritusele ～に",Chapter 19 Words
-315,寄る,よる,astuma läbi,～に,Chapter 19 Words
-316,遅れる,おくれる,hilinema,～に,Chapter 19 Words;Chapter 21 Kanji
-317,晴れる,はれる,(ilm) selgeneb,,Chapter 19 Words
-318,もてる,もてる,populaarne olema (romantilises mõttes),～に,Chapter 19 Words
-319,招待する,しょうたいする,"kedagi kutsuma (üritusele, kohta)","inimene を, üritus/koht に",Chapter 19 Words
-320,遠慮する,えんりょする,esialgu tagasi hoidma; hoiduma,,Chapter 19 Words
-321,ごちそうする,ごちそうする,"(kedagi) sööma kostitama/kutsuma, välja tegema","inimene に, eine を",Chapter 19 Words
-322,話をする,はなしをする,vestlema,,Chapter 19 Words
-323,それで,それで,"seega, seetõttu",,Chapter 19 Words
-324,卒業する,そつぎょう(する),kooli lõpetama,,Chapter 19 Kanji
-325,大工,だいく,ehitaja,,Chapter 19 Kanji
-326,究める,きわめる,põhjalikult uurima,,Chapter 19 Kanji
-327,伺う,うかがう,alandlik külastama/küsima,,Chapter 20 Words
-328,参る,まいる,alandlik いく ja くる,,Chapter 20 Words
-329,曲がる,まがる,"keerama (vasakule, paremale)","nurka を, suunda に",Chapter 20 Words
-330,戻る,もどる,tagasi tulema,～に,Chapter 20 Words
-331,伝える,つたえる,(sõnumit) edastama,"～を, inimene に",Chapter 20 Words
-332,待たせる,またせる,(kedagi) ootama jätma,～を,Chapter 20 Words
-333,交換する,こうかんする,vahetama,X と Y を,Chapter 20 Words
-334,生活する,せいかつする,(elu) elama,,Chapter 20 Words
-335,返品する,へんぴんする,tagastama (kaupa),を,Chapter 20 Words
-336,かしこまりました,かしこまりました,"Kindlasti, muidugi.(teenindaja, müüja kasutab kliendiga)",,Chapter 20 Words
-337,失礼しました,しつれいしました,Mul on väga kahju; Vabandage mind (viisakas),,Chapter 20 Words
-338,申し訳ありません,もうしわけありません,Ma vabandan väga.,,Chapter 20 Words
-339,止まる,とまる,"seisma jääma, peatuma",,Chapter 20 Kanji
-340,止める,とめる,peatama,,Chapter 20 Kanji
-341,中止する,ちゅうし(する),"tühistama, ära jätma",,Chapter 20 Kanji
-342,禁(きん)止する,きんし(する),"ära keelama, keeld",,Chapter 20 Kanji
-343,両手,りょうて,mõlemad käed,,Chapter 20 Kanji
-344,両替(がえ)する,りょうがえ(する),valuuta vahetus,,Chapter 20 Kanji
-345,無い,ない,pole,,Chapter 20 Kanji
-346,微(ほほ)笑む,ほほえむ,kergelt naerma,,Chapter 20 Kanji
-347,爆(ばく)笑する,ばくしょうする,naerma pahvatama,,Chapter 20 Kanji
-348,絶える,たえる,"lõppema, surema",,Chapter 20 Kanji
-349,絶滅(めつ)する,ぜつめつ(する),välja surema,,Chapter 20 Kanji
-350,気絶する,きぜつ(する),minestama,,Chapter 20 Kanji
-351,絶望(ぼう)する,ぜつぼう(する),lootust kaotama,,Chapter 20 Kanji
-352,反対する,はんたい(する),vastanduma,,Chapter 20 Kanji
-353,対する,たいする,"suhtes, vastu, poole, suunas (ING:towards)",～に,Chapter 20 Kanji
-354,対決する,たいけつ(する),võistlema,,Chapter 20 Kanji
-355,続ける,つづける,jätkama,,Chapter 20 Kanji
-356,続く,つづく,jätkuma,,Chapter 20 Kanji
-357,文句を言う,もんくをいう,"kaebama, virisema",,Chapter 21 Words
-358,置く,おく,panema; asetama,"～に (koht), ～を (asi)",Chapter 21 Words
-359,気が付く,きがつく,märkama,～に,Chapter 21 Words
-360,ける,ける,jalaga lööma,～を,Chapter 21 Words
-361,刺す,さす,nõelama; (putukas) hammustama; pussitama,～を,Chapter 21 Words
-362,触る,さわる,puudutama,～に/を,Chapter 21 Words
-363,捕まる,つかまる,arreteeritud olema; kinni püütud olema,～が,Chapter 21 Words
-364,包む,つつむ,ümber panema; katma,～を,Chapter 21 Words
-365,殴る,なぐる,lööma; virutama,～を,Chapter 21 Words
-366,盗む,ぬすむ,varastama; röövima,～を,Chapter 21 Words
-367,貼る,はる,kleepima; (seina peale) panema,"～に (koht), ～を (asi)",Chapter 21 Words
-368,踏む,ふむ,peale astuma,～を,Chapter 21 Words
-369,ふる,ふる,tagasi lükkama; keelduma; maha jätma,～を,Chapter 21 Words
-370,焼く,やく,küpsetama; grillima; kõrvetama,～を,Chapter 21 Words
-371,いじめる,いじめる,kiusama,～を,Chapter 21 Words
-372,着替える,きがえる,riideid vahetama,,Chapter 21 Words
-373,ためる,ためる,raha säästma,～を,Chapter 21 Words
-374,つづける,つづける,jätkama,～を,Chapter 21 Words
-375,ほめる,ほめる,kiitma; komplimente tegema,～を,Chapter 21 Words
-376,間違える,まちがえる,"viga tegema; eksima, vigu tegema",～を,Chapter 21 Words;Chapter 23 Kanji
-377,見つける,みつける,leidma,～を,Chapter 21 Words
-378,準備する,じゅんびする,ette valmistama,,Chapter 21 Words
-379,ばかにする,ばかにする,solvama; lolliks tegema,～を,Chapter 21 Words
-380,びっくりする,びっくりする,üllatunud olema,～に,Chapter 21 Words
-381,昼寝をする,ひるねをする,uinakut tegema,,Chapter 21 Words
-382,連絡する,れんらくする,kontakteeruma,～に (inimene),Chapter 21 Words
-383,信じる,しんじる,"uskuma, usaldama",,Chapter 21 Kanji
-384,舞(ぶ)台,ぶたい,lava,,Chapter 21 Kanji
-385,風邪(ぜ)をひく,かぜをひく,külmetama,,Chapter 21 Kanji
-386,重ねる,かさねる,midagi laduma,～を,Chapter 21 Kanji
-387,重なる,かさなる,laotud olema,～が,Chapter 21 Kanji
-388,計る　NB!量る,はかる　NB!はかる,mõõtma NB! kaaluma,,Chapter 21 Kanji
-389,遅刻(こく)する,ちこくする,hilinema,,Chapter 21 Kanji
-390,配る,くばる,kõigile jagama,,Chapter 21 Kanji
-391,配達(たつ)する,はいたつ(する),"koju tooma, koju vedu",,Chapter 21 Kanji
-392,相手,あいて,"kaaslane, vastane, partner; vastane, partner",,Chapter 22 Words;Chapter 23 Kanji
-393,勝つ,かつ,võitma,～に,Chapter 22 Words
-394,コピーを取る,コピーをとる,koopiat tegema,,Chapter 22 Words
-395,拾う,ひろう,(midagi) üles korjama,～を,Chapter 22 Words
-396,放っておく,ほ(う)っておく,"(kedagi/midagi) üksi jätma, hooletusse jätma",～を,Chapter 22 Words
-397,間に合う,まにあう,õigel ajal jõudma,～に,Chapter 22 Words
-398,育てる,そだてる,kasvatama,～を,Chapter 22 Words
-399,助ける,たすける,"aitama, päästma",～を,Chapter 22 Words
-400,負ける,まける,kaotama (võistlust),～に,Chapter 22 Words
-401,お願いする,おねがいする,abi paluma,～に、～を,Chapter 22 Words
-402,賛成する,さんせいする,nõustama,～に,Chapter 22 Words
-403,失敗する,しっぱいする,ebaõnnestuma,,Chapter 22 Words
-404,徹夜する,てつやする,ööläbi üleval olema,,Chapter 22 Words
-405,反対する,はんたいする,vastanduma; vastu vaidlema,～に,Chapter 22 Words
-406,翻訳する,ほんやくする,tõlkima,～を,Chapter 22 Words
-407,そんなこと(は)ない,そんなこと(は)ない,See ei ole nii.,,Chapter 22 Words
-408,記入する,きにゅう(する),täitma (dokument),,Chapter 22 Kanji
-409,暗(あん)記する,あんき(する),"pähe õppima, meelde jätma",,Chapter 22 Kanji
-410,回す,まわす,midagi keerutama,～を,Chapter 22 Kanji
-411,守る,まもる,midagi/kedagi kaitsma,～を,Chapter 22 Kanji
-412,留守にする,るすにする,mitte kodus olema,～を,Chapter 22 Kanji
-413,期(き)待する,きたい(する),lootuslikult ootama,,Chapter 22 Kanji
-414,招(しょう)待する,しょうたい(する),kutsuma,,Chapter 22 Kanji
-415,残す,のこす,midagi/kedagi järele jätma,～を,Chapter 22 Kanji
-416,残る,のこる,jääma,～が,Chapter 22 Kanji
-417,説明(する),せつめい(する),"selgitama, seletus",,Chapter 22 Kanji
-418,家内,かない,minu abikaasa (naine),,Chapter 22 Kanji
-419,国内,こくない,siseriik,,Chapter 22 Kanji
-420,思い出,おもいで,"mälestus, meenutus",,Chapter 23 Words
-421,いなくなる,いなくなる,"(keegi) kaob, lahkub",～が,Chapter 23 Words
-422,お世話になる,おせわになる,(kellegi) hoole all olema,,Chapter 23 Words
-423,違う,ちがう,"erinema; vale olema; vale, erinema",～と;～が,Chapter 23 Words;Chapter 23 Kanji
-424,なくなる,なくなる,kadunud olema; kaduma,～が,Chapter 23 Words
-425,気に入る,きにいる,"(miski) meeldib, sobib",～が/を,Chapter 23 Words
-426,悪口を言う,わるぐちをいう,(kellestki) taga rääkima,,Chapter 23 Words
-427,受ける,うける,"tegema (eksamit, intervjuud)",～を,Chapter 23 Words
-428,換える,かえる,"vahetama, muutma",～を,Chapter 23 Words
-429,答える,こたえる,vastama,～に,Chapter 23 Words;Chapter 23 Kanji
-430,離れる,はなれる,(keegi/miski) eraldub; lahkub,～と,Chapter 23 Words
-431,〜顔をする,〜かおをする,"nägema välja (kuri, rõõmus jms)",,Chapter 23 Words
-432,がっかりする,がっかりする,pettunud olema,～に,Chapter 23 Words
-433,我慢する,がまんする,"kannatama, kannatlik olema",～を,Chapter 23 Words
-434,世話をする,せわをする,"hoolt kandma, hoolitsema",,Chapter 23 Words
-435,同情する,どうじょうする,sümpatiseerima,～に,Chapter 23 Words
-436,パンクする,パンクする,(rehv) saab tühjaks,～が,Chapter 23 Words
-437,戻ってくる,もどってくる,(keegi/miski) tuleb tagasi,,Chapter 23 Words
-438,優勝する,ゆうしょうする,"võitma (tiitlit, meistrivõistlusi)",,Chapter 23 Words
-439,元気でね,げんきでね,Hoolitse enda eest.,,Chapter 23 Words
-440,激(げき)怒する,げきど(する),"raevutsema, raev",,Chapter 23 Kanji
-441,変える,かえる,midagi muutma,～を,Chapter 23 Kanji
-442,変わる,かわる,muutuma,～が,Chapter 23 Kanji
-443,相談(だん)する,そうだん(する),"arutlema, arutus",,Chapter 23 Kanji
-444,比べる,くらべる,võrdlema,～を; ～に,Chapter 23 Kanji
-445,強調する,きょうちょう(する),"rõhutama, rõhk",,Chapter 23 Kanji
-446,感じる,かんじる,tundma,,Chapter 23 Kanji
-447,感謝(しゃ)する,かんしゃする,"tänulik olema, tänama",,Chapter 23 Kanji
+23,上る（上ります）,のぼる（のぼります）,üles minema,,Chapter 4 Kanji
+24,つまらない,つまらない,igav,,Chapter 5 Words
+25,泳ぐ,およぐ,ujuma,,Chapter 5 Words
+26,乗る,のる,"sõitma; [sõidukile] minema; sõidukiga sõitma, sõidukisse istuma",に,Chapter 5 Words;Chapter 14 Kanji
+27,やる,やる,"tegema, läbi viima; andma loomadele, taimedele või noorematele; NB! tegema",を;～を,Chapter 5 Words;Chapter 21 Words
+28,出かける,でかける,välja minema,,Chapter 5 Words
+29,見える,みえる,"nähtav olema, näha olema; nähtav olema",が,Chapter 5 Kanji;Chapter 15 Words
+30,遊ぶ,あそぶ,mängima; aega veetma,,Chapter 6 Words
+31,急ぐ,いそぐ,kiirustama,,Chapter 6 Words;Chapter 14 Kanji
+32,お風呂に入る,おふろにはいる,vanni minema,に,Chapter 6 Words
+33,返す,かえす,tagastama,に; を,Chapter 6 Words
+34,消す,けす,kinni panema; kustutama,を,Chapter 6 Words
+35,死ぬ,しぬ,surema,,Chapter 6 Words;Chapter 14 Kanji
+36,座る,すわる,istuma,に,Chapter 6 Words
+37,立つ,たつ,"püsti seisma; seisma, püsti seisma",,Chapter 6 Words;Chapter 10 Kanji
+38,タバコを吸う,たばこをすう,suitsetama,を,Chapter 6 Words
+39,使う,つかう,kasutama,を,Chapter 6 Words;Chapter 12 Kanji
+40,手伝う,てつだう,aitama,を,Chapter 6 Words
+41,入る,はいる,"sisenema; sissnema, sisse astuma",に,Chapter 6 Words;Chapter 7 Kanji
+42,持つ,もつ,"kandma; hoidma; kaasas olema, omama, hoidma",を,Chapter 6 Words;Chapter 10 Kanji
+43,休む,やすむ,puuduma; puhkama,を,Chapter 6 Words;Chapter 8 Kanji
+44,開ける,あける,avama,を,Chapter 6 Words
+45,教える,おしえる,"õpetama, juhendama; õpetama, ütlema/seletama",に;を,Chapter 6 Words;Chapter 16 Kanji
+46,降りる,おりる,maha tulema,を,Chapter 6 Words
+47,借りる,かりる,laenama,に; を,Chapter 6 Words
+48,閉める,しめる,sulgema,,Chapter 6 Words
+49,シャワーを浴びる,シャワーをあびる,dušši alla minema,を,Chapter 6 Words
+50,つける,つける,tööle panema; sisse lülitama,を,Chapter 6 Words
+51,電話をかける,でんわをかける,helistama,に,Chapter 6 Words
+52,忘れる,わすれる,unustama; maha jätma,を,Chapter 6 Words;Chapter 22 Kanji
+53,電話する,でんわする,helistama,に,Chapter 6 Words;Chapter 8 Words
+54,連れてくる,つれてくる,(inimest) kaasa tooma/võtma,を,Chapter 6 Words
+55,持ってくる,もってくる,(asja) kaasa tooma/võtma,を,Chapter 6 Words
+56,出る,でる,"väljuma; tulema, ilmuma",に;を,Chapter 6 Kanji;Chapter 9 Words
+57,出す,だす,"välja saatma, üle andma; (midagi) välja võtma; (midagi) sisse andma",を,Chapter 6 Kanji;Chapter 16 Words
+58,出せきする,しゅっせきする,osalema,,Chapter 6 Kanji
+59,分かる,わかる,aru saama,,Chapter 6 Kanji
+60,生まれる,うまれる,sündima,,Chapter 6 Kanji
+61,生きている,いきている,elus olema,,Chapter 6 Kanji
+62,学ぶ,まなぶ,õppima,,Chapter 6 Kanji
+63,歌う,うたう,laulma,を,Chapter 7 Words;Chapter 11 Kanji
+64,かぶる,かぶる,pähe panema,を,Chapter 7 Words
+65,かぶっている,かぶっている,(peas) kandma,,Chapter 7 Words
+66,知る,しる,teadma,を,Chapter 7 Words
+67,知っています,しっています,Ma tean.,,Chapter 7 Words
+68,知りません,しりません,Ma ei tea.,,Chapter 7 Words
+69,住む,すむ,elama,,Chapter 7 Words
+70,住んでいる,すんでいる,elama (jätkuvalt); elama,,Chapter 7 Words;Chapter 9 Kanji;Chapter 10 Kanji
+71,はく,はく,jalga panema,を,Chapter 7 Words
+72,はいている,はいている,(jalas) kandma,,Chapter 7 Words
+73,太る,ふとる,(kaalust) juurde võtma,,Chapter 7 Words
+74,太っています,ふとっています,paks olema,,Chapter 7 Words
+75,かける,かける,"(prille, ehteid) kandma; istuma",を;～に,Chapter 7 Words;Chapter 19 Words
+76,着る,きる,selga panema,を,Chapter 7 Words;Chapter 13 Kanji
+77,着ている,きている,kandma (ülevalpool vööd),,Chapter 7 Words
+78,勤める,つとめる,(kellegi) jaoks töötama,に,Chapter 7 Words
+79,やせる,やせる,(kaalust) alla võtma,,Chapter 7 Words
+80,やせています,やせています,kõhn olema,,Chapter 7 Words
+81,結婚する,けっこんする,abielluma,と,Chapter 7 Words
+82,結婚している,けっこんしている,abielus olema,,Chapter 7 Words
+83,入れる,いれる,sisse panema; (midagi) sisse panema,を;に,Chapter 7 Kanji;Chapter 16 Words
+84,あさって,あさって,ülehomme,,Chapter 8 Words
+85,雨が降る,あめがふる,sajab vihma,,Chapter 8 Words
+86,洗う,あらう,pesema,を,Chapter 8 Words
+87,言う,いう,ütlema,,Chapter 8 Words;Chapter 8 Kanji
+88,遅くなる,おそくなる,hilinema,,Chapter 8 Words
+89,思う,おもう,mõtlema; arvama,,Chapter 8 Words;Chapter 8 Kanji
+90,切る,きる,lõikama,を,Chapter 8 Words;Chapter 14 Kanji
+91,作る,つくる,"tegema; valmistama, tegema",を,Chapter 8 Words;Chapter 8 Kanji
+92,持っていく,もっていく,midagi võtma,を,Chapter 8 Words
+93,じろじろ見る,じろじろみる,"vahtima, vaatama",を,Chapter 8 Words
+94,捨てる,すてる,ära viskama,を,Chapter 8 Words
+95,始める,はじめる,alustama,を,Chapter 8 Words
+96,運転する,うんてんする,sõitma,を,Chapter 8 Words
+97,洗濯する,せんたくする,pesu pesema,を,Chapter 8 Words
+98,掃除する,そうじする,koristama,を,Chapter 8 Words
+99,料理する,りょうりする,süüa tegema,,Chapter 8 Words
+100,聞こえる,きこえる,kuulma; kuuldav olema,～が,Chapter 8 Kanji;Chapter 20 Words
+101,薬を飲む,くすりをのむ,ravimeid võtma,,Chapter 9 Words
+102,踊る,おどる,tantsima,,Chapter 9 Words
+103,人気がある,にんきがある,populaarne olema,,Chapter 9 Words
+104,弾く,ひく,mängima keelpilli või klaverit,を,Chapter 9 Words
+105,もらう,もらう,kelleltki saama,を,Chapter 9 Words
+106,覚える,おぼえる,meelde jätma,を,Chapter 9 Words
+107,運動する,うんどうする,trenni tegema,,Chapter 9 Words
+108,散歩する,さんぽする,jalutama minema,,Chapter 9 Words
+109,少ない,すくない,vähe; vähene; vähe,,Chapter 9 Kanji;Chapter 17 Words
+110,知っている,しっている,teadma,,Chapter 9 Kanji
+111,来ます,きます,tulema,,Chapter 9 Kanji
+112,来ない,こない,ei tule,,Chapter 9 Kanji
+113,来た,きた,tulema (minevik),,Chapter 9 Kanji
+114,冷たい,つめたい,"külm (asi, inimene)",,Chapter 10 Words
+115,かかる,かかる,"kuluma (aeg, raha)",,Chapter 10 Words
+116,泊まる,とまる,"peatuma, ööbima (hotellis jne)",に,Chapter 10 Words
+117,なる,なる,"saama, muutuma",,Chapter 10 Words
+118,払う,はらう,"maksma; maksma, harjaga pühkima",を,Chapter 10 Words;Chapter 20 Kanji
+119,決める,きめる,otsustama,を,Chapter 10 Words
+120,旅行する,りょこうする,reisima,,Chapter 10 Words
+121,練習する,れんしゅうする,harjutama,を,Chapter 10 Words
+122,売る,うる,müüma,を,Chapter 10 Kanji;Chapter 15 Words
+123,持って来る,もってくる,asju tooma,,Chapter 10 Kanji
+124,持って行く,もっていく,asju viima,,Chapter 10 Kanji
+125,うそをつく,うそをつく,valetama,,Chapter 11 Words
+126,飼う,かう,omama (looma),を,Chapter 11 Words
+127,サボる,サボる,tunde üle laskma,を,Chapter 11 Words
+128,取る,とる,"võtma (loenguid), saama (hindeid)",を,Chapter 11 Words
+129,習う,ならう,õppima,を;～を,Chapter 11 Words;Chapter 17 Kanji
+130,登る,のぼる,ronima,に,Chapter 11 Words
+131,働く,はたらく,töötama,,Chapter 11 Words;Chapter 12 Kanji
+132,疲れる,つかれる,väsima ära,,Chapter 11 Words
+133,やめる,やめる,lõpetama,を,Chapter 11 Words
+134,けんかする,けんかする,"kaklema, vaidlema",,Chapter 11 Words
+135,紹介する,しょうかいする,tutvustama,,Chapter 11 Words
+136,ダイエットする,ダイエットする,dieedile minema,,Chapter 11 Words
+137,遅刻する,ちこくする,hilinema (kohtumisele),に,Chapter 11 Words
+138,留学する,りゅうがくする,välismaal õppima,に,Chapter 11 Words
+139,痛い,いたい,"valus, valulik; valus",,Chapter 12 Words;Chapter 20 Kanji
+140,歩く,あるく,jalutama; mida mööda käima; kõndima,～を,Chapter 12 Words;Chapter 17 Kanji;Chapter 20 Words
+141,風邪をひく,かぜをひく,külmetuma,,Chapter 12 Words
+142,興味がある,きょうみがある,huvi tundma,,Chapter 12 Words
+143,なくす,なくす,kaotama,を,Chapter 12 Words
+144,熱がある,ねつがある,palavikus olema,,Chapter 12 Words
+145,咳が出る,せきがでる,köha olema,,Chapter 12 Words
+146,別れる,わかれる,"lahku minema, eraldi minema; lahku minema",と,Chapter 12 Words;Chapter 12 Kanji
+147,緊張する,きんちょうする,närviline olema,,Chapter 12 Words
+148,心配する,しんぱいする,muretsema,,Chapter 12 Words
+149,元気がない,げんきがない,ei näe hea välja,,Chapter 12 Words
+150,起こす,おこす,üles ajama; (kedagi) üles äratama,を,Chapter 12 Kanji;Chapter 16 Words
+151,",起こる",おこる,juhtuma,,Chapter 12 Kanji
+152,動く,うごく,"liikuma, töötama (asi)",,Chapter 12 Kanji
+153,連れて帰る,つれてかえる,koju viima (inimest),,Chapter 12 Kanji
+154,編む,あむ,kuduma,を,Chapter 13 Words
+155,貸す,かす,laenama; üürima; välja laenama,に;を,Chapter 13 Words;Chapter 16 Words;Chapter 18 Kanji
+156,頑張る,がんばる,püüdma (anda endast parimat),,Chapter 13 Words
+157,泣く,なく,nutma,,Chapter 13 Words
+158,磨く,みがく,(hambaid) pesema; poleerima,を,Chapter 13 Words
+159,約束を守る,やくそくをまもる,lubadust hoidma,,Chapter 13 Words
+160,感動する,かんどうする,liigutatud olema; südant liigutatud olema [liigutatud olema],に,Chapter 13 Words;Chapter 23 Kanji
+161,いらっしゃいます,いらっしゃいます,(keegi) on kohal/kodus (viisakas),,Chapter 13 Words
+162,〜と申します,〜ともうします,minu nimi on (viisakas),,Chapter 13 Words
+163,空ける,あける,(istekohta) vabastama,,Chapter 13 Kanji
+164,空く,あく,(istekohta) vabaks minema,,Chapter 13 Kanji
+165,着く,つく,saabuma; jõudma,に,Chapter 13 Kanji;Chapter 15 Words
+166,送る,おくる,"saatma; (kedagi) kõndima/autoga viima, saatma","に;を;inimene を, koht まで",Chapter 14 Words;Chapter 19 Words;Chapter 21 Kanji
+167,似合う,にあう,(kellelegi) sobima,が,Chapter 14 Words
+168,あきらめる,あきらめる,alla andma,を,Chapter 14 Words
+169,あげる,あげる,(kellelegi) andma,に; を,Chapter 14 Words
+170,くれる,くれる,(mulle) andma,に; を,Chapter 14 Words
+171,できる,できる,valmima,が,Chapter 14 Words
+172,相談する,そうだんする,konsulteerima,に,Chapter 14 Words
+173,プロポーズする,プロポーズする,abielu ettepanekut tegema,に,Chapter 14 Words
+174,注意する,ちゅういする,"hoiatama; ette vaatama; ettevaatlik olema, hoiatust andma",に,Chapter 14 Words;Chapter 19 Words
+175,当たる,あたる,palliga pihta saama,,Chapter 14 Kanji
+176,下ろす,おろす,(raha) välja võtma,を,Chapter 15 Words
+177,描く,かく,joonistama; maalima,を,Chapter 15 Words
+178,探す,さがす,otsima,を,Chapter 15 Words
+179,誘う,さそう,(kuskile) kutsuma,を,Chapter 15 Words
+180,しゃべる,しゃべる,jutustama,,Chapter 15 Words
+181,付き合う,つきあう,kohtuma; seltsiks olema,と; に,Chapter 15 Words
+182,保険に入る,ほけんにはいる,kindlustust ostma,に,Chapter 15 Words
+183,気を付ける,きをつける,ettevaatlik olema,に,Chapter 15 Words
+184,調べる,しらべる,(millegi kohta) uurima; uurima,を,Chapter 15 Words;Chapter 23 Kanji
+185,観光する,かんこうする,vaatamisväärsustega tutvuma,,Chapter 15 Words
+186,卒業する,そつぎょうする,lõpetama,を,Chapter 15 Words
+187,予約する,よやくする,"reserveerima, broneerima",を,Chapter 15 Words
+188,参加する,さんかする,osalema,に,Chapter 15 Words
+189,発表する,はっぴょうする,"esitlust tegema; esitlus, esitama",～について,Chapter 15 Words;Chapter 17 Kanji
+190,注ぐ,そそぐ,valama,,Chapter 15 Kanji
+191,運(うん)転(する),うんてんする,sõidukit juhtima,,Chapter 15 Kanji
+192,転がる,ころがる,veerema,,Chapter 15 Kanji
+193,転ぶ,ころぶ,ümber kukkuma; maha kukkuma,,Chapter 15 Kanji;Chapter 18 Words
+194,〜を借りる,かりる,"laenutama, laenu võtma",,Chapter 15 Kanji
+195,走る,はしる,"jooksma, sõiduk sõidab; jooksma",,Chapter 15 Kanji;Chapter 22 Words
+196,〜を建てる,たてる,ehitama,,Chapter 15 Kanji
+197,〜が建つ,たつ,(hoonet/maja) valmima,,Chapter 15 Kanji
+198,〜が足りる,たりる,piisav olema,,Chapter 15 Kanji
+199,〜を通る,とおる,läbi minema,,Chapter 15 Kanji
+200,〜に通う,かよう,tööl/koolis/trennis käima,,Chapter 15 Kanji
+201,汚い,きたない,"räpane, must",,Chapter 16 Words
+202,おごる,おごる,(kellelegi) välja tegema,に; を,Chapter 16 Words
+203,落ち込む,おちこむ,masendusse langema,,Chapter 16 Words
+204,困る,こまる,raskustes olema,,Chapter 16 Words
+205,連れていく,つれていく,(kedagi kuskile) viima,を; に,Chapter 16 Words
+206,直す,なおす,parandama,を,Chapter 16 Words
+207,道に迷う,みちにまよう,ära eksima,,Chapter 16 Words
+208,見つかる,みつかる,leitud olema,が,Chapter 16 Words
+209,迎えに行く,むかえにいく,vastu minema; (kellelegi) järele minema,まで/に;を,Chapter 16 Words;Chapter 22 Words
+210,訳す,やくす,tõlkima,を; に,Chapter 16 Words
+211,笑う,わらう,naerma,,Chapter 16 Words;Chapter 20 Kanji
+212,アイロンをかける,アイロンをかける,triikima,に,Chapter 16 Words
+213,集める,あつめる,koguma; midagi koguma,を;～を,Chapter 16 Words;Chapter 17 Kanji
+214,乗り遅れる,のりおくれる,"(bussist, rongist, vms) maha jääma; transpordist maha jääma",に,Chapter 16 Words;Chapter 21 Kanji
+215,見せる,みせる,näitama,を,Chapter 16 Words
+216,朝寝坊する,あさねぼうする,üle magama,,Chapter 16 Words
+217,案内する,あんないする,ringi näitama,を,Chapter 16 Words
+218,説明する,せつめいする,"selgitama, seletama",,Chapter 16 Words
+219,迎えに来る,むかえにくる,järgi tulema,まで/に; を,Chapter 16 Words
+220,考える,かんがえる,mõtlema; mõtlema; kaaluma,,Chapter 16 Kanji;Chapter 18 Words
+221,参(さん)考(にする),さんこうにする,"viitama, info allikana kasutama",,Chapter 16 Kanji
+222,運ぶ,はこぶ,"vedama, tassima; kandma ühest kohast teise, transportima",～を,Chapter 16 Kanji;Chapter 22 Words
+223,選ぶ,えらぶ,valima,,Chapter 17 Words
+224,髪をとかす,かみをとかす,juukseid kammima,,Chapter 17 Words
+225,お湯を沸かす,おゆをわかす,vett keetma,,Chapter 17 Words
+226,込む,こむ,rahvarohkeks muutuma,,Chapter 17 Words
+227,宝くじに当たる,たからくじにあたる,lotoga võitma,,Chapter 17 Words
+228,脱ぐ,ぬぐ,riideid seljast võtma,,Chapter 17 Words
+229,ひげをそる,ひげをそる,habet ajama,,Chapter 17 Words
+230,淹れる,いれる,"teed, kohvi vms valmistama",,Chapter 17 Words
+231,かぎをかける,かぎをかける,lukustama,,Chapter 17 Words
+232,足りる,たりる,piisama; piisavalt olema,,Chapter 17 Words
+233,慣れる,なれる,harjuma,,Chapter 17 Words
+234,化粧する,けしょうする,meikima,,Chapter 17 Words
+235,就職する,しゅうしょくする,täiskohaga tööd saama,,Chapter 17 Words
+236,(ネクタイ)をする,(ネクタイ)をする,"kandma väikseid esemeid (nt lipsu, kella…)",～を,Chapter 17 Words
+237,離婚する,りこんする,lahutama,,Chapter 17 Words
+238,おめでとうございます,おめでとうございます,Palju õnne!,,Chapter 17 Words
+239,結ぶ,むすぶ,kinni siduma,～を; ～と,Chapter 17 Kanji
+240,結婚(する),けっこん(する),kellega abielluma,～と,Chapter 17 Kanji
+241,離婚(する),りこん(する),kellega lahutama,～と,Chapter 17 Kanji
+242,発明する,はつめいする,"leiutis, leiutama",～を,Chapter 17 Kanji
+243,発見する,はっけんする,"avastus, avastama",～を,Chapter 17 Kanji
+244,表す,あらわす,väljendama,～を,Chapter 17 Kanji
+245,活用する,かつようする,"ümber tegema, uuesti kasutama, käänama, käänded",,Chapter 17 Kanji
+246,活気がある/ない,かっきがある/ない,elujõukas olema/mitte,,Chapter 17 Kanji
+247,写す,うつす,kopeerima,～を,Chapter 17 Kanji
+248,写る,うつる,kopeeruma,～が,Chapter 17 Kanji
+249,描(びょう)写する,びょうしゃする,"kirjeldama, kirjeldus",,Chapter 17 Kanji
+250,進む,すすむ,"edasi minema, edasi liikuma",,Chapter 17 Kanji
+251,進める,すすめる,"edasi liigutama, edasi panema, edasi viima (plaanid)",,Chapter 17 Kanji
+252,謝る,あやまる,vabandama,～に,Chapter 18 Words
+253,押す,おす,vajutama; suruma,～を,Chapter 18 Words
+254,落とす,おとす,kukutama (midagi),～を,Chapter 18 Words
+255,壊す,こわす,(midagi) lõhkuma,～を,Chapter 18 Words
+256,咲く,さく,õitsema,～が,Chapter 18 Words
+257,助かる,たすかる,päästetud olema,,Chapter 18 Words
+258,頼む,たのむ,küsima (teenet),"inimene に, ～を",Chapter 18 Words
+259,つく,つく,"(miski) läheb käima, sisse",～が,Chapter 18 Words
+260,汚す,よごす,ära määrima,～を,Chapter 18 Words
+261,片付ける,かたづける,korda tegema,～を,Chapter 18 Words
+262,壊れる,こわれる,(miski) puruneb,～が,Chapter 18 Words
+263,汚れる,よごれる,määrduma,～が,Chapter 18 Words
+264,注文する,ちゅうもんする,tellimust esitama,～を,Chapter 18 Words
+265,お先に失礼します,おさきにしつれいします,Vabandage mind (et lahkun varem),,Chapter 18 Words
+266,努(ど)力,どりょく(する),pingutama,,Chapter 18 Kanji
+267,協(きょう)力,きょうりょく(する),koostööd tegema,,Chapter 18 Kanji
+268,試す,ためす,"proovima, katsetama",,Chapter 18 Kanji
+269,経(けい)験(する),けいけん(する),"koegemus, kogema",,Chapter 18 Kanji
+270,終わる,おわる,lõppema,,Chapter 18 Kanji
+271,終わりにする,おわりにする,lõpetama,,Chapter 18 Kanji
+272,怒る,おこる,vihastama,,Chapter 19 Words;Chapter 23 Kanji
+273,お休みになる,おやすみになる,austav ねる,,Chapter 19 Words
+274,決まる,きまる,otsustatud olema,～が,Chapter 19 Words
+275,ご覧になる,ごらんになる,austav みる,,Chapter 19 Words
+276,知り合う,しりあう,tutvuma (kellegagi),～と,Chapter 19 Words
+277,引っ越す,ひっこす,kolima (teise kohta),～に,Chapter 19 Words
+278,呼ぶ,よぶ,"hüüdma (kellegi nime), kutsuma (inimest üritusele)","nime ～を, inimest ～を, üritusele ～に",Chapter 19 Words
+279,寄る,よる,astuma läbi,～に,Chapter 19 Words
+280,遅れる,おくれる,hilinema,～に,Chapter 19 Words;Chapter 21 Kanji
+281,晴れる,はれる,(ilm) selgeneb,,Chapter 19 Words
+282,もてる,もてる,populaarne olema (romantilises mõttes),～に,Chapter 19 Words
+283,招待する,しょうたいする,"kedagi kutsuma (üritusele, kohta)","inimene を, üritus/koht に",Chapter 19 Words
+284,遠慮する,えんりょする,esialgu tagasi hoidma; hoiduma,,Chapter 19 Words
+285,ごちそうする,ごちそうする,"(kedagi) sööma kostitama/kutsuma, välja tegema","inimene に, eine を",Chapter 19 Words
+286,話をする,はなしをする,vestlema,,Chapter 19 Words
+287,卒業する,そつぎょう(する),kooli lõpetama,,Chapter 19 Kanji
+288,究める,きわめる,põhjalikult uurima,,Chapter 19 Kanji
+289,伺う,うかがう,alandlik külastama/küsima,,Chapter 20 Words
+290,参る,まいる,alandlik いく ja くる,,Chapter 20 Words
+291,曲がる,まがる,"keerama (vasakule, paremale)","nurka を, suunda に",Chapter 20 Words
+292,戻る,もどる,tagasi tulema,～に,Chapter 20 Words
+293,伝える,つたえる,(sõnumit) edastama,"～を, inimene に",Chapter 20 Words
+294,待たせる,またせる,(kedagi) ootama jätma,～を,Chapter 20 Words
+295,交換する,こうかんする,vahetama,X と Y を,Chapter 20 Words
+296,生活する,せいかつする,(elu) elama,,Chapter 20 Words
+297,返品する,へんぴんする,tagastama (kaupa),を,Chapter 20 Words
+298,かしこまりました,かしこまりました,"Kindlasti, muidugi.(teenindaja, müüja kasutab kliendiga)",,Chapter 20 Words
+299,失礼しました,しつれいしました,Mul on väga kahju; Vabandage mind (viisakas),,Chapter 20 Words
+300,申し訳ありません,もうしわけありません,Ma vabandan väga.,,Chapter 20 Words
+301,止まる,とまる,"seisma jääma, peatuma",,Chapter 20 Kanji
+302,止める,とめる,peatama,,Chapter 20 Kanji
+303,中止する,ちゅうし(する),"tühistama, ära jätma",,Chapter 20 Kanji
+304,禁(きん)止する,きんし(する),"ära keelama, keeld",,Chapter 20 Kanji
+305,両替(がえ)する,りょうがえ(する),valuuta vahetus,,Chapter 20 Kanji
+306,微(ほほ)笑む,ほほえむ,kergelt naerma,,Chapter 20 Kanji
+307,爆(ばく)笑する,ばくしょうする,naerma pahvatama,,Chapter 20 Kanji
+308,絶える,たえる,"lõppema, surema",,Chapter 20 Kanji
+309,絶滅(めつ)する,ぜつめつ(する),välja surema,,Chapter 20 Kanji
+310,気絶する,きぜつ(する),minestama,,Chapter 20 Kanji
+311,絶望(ぼう)する,ぜつぼう(する),lootust kaotama,,Chapter 20 Kanji
+312,反対する,はんたい(する),vastanduma,,Chapter 20 Kanji
+313,対する,たいする,"suhtes, vastu, poole, suunas (ING:towards)",～に,Chapter 20 Kanji
+314,対決する,たいけつ(する),võistlema,,Chapter 20 Kanji
+315,続ける,つづける,jätkama,,Chapter 20 Kanji
+316,続く,つづく,jätkuma,,Chapter 20 Kanji
+317,文句を言う,もんくをいう,"kaebama, virisema",,Chapter 21 Words
+318,置く,おく,panema; asetama,"～に (koht), ～を (asi)",Chapter 21 Words
+319,気が付く,きがつく,märkama,～に,Chapter 21 Words
+320,ける,ける,jalaga lööma,～を,Chapter 21 Words
+321,刺す,さす,nõelama; (putukas) hammustama; pussitama,～を,Chapter 21 Words
+322,触る,さわる,puudutama,～に/を,Chapter 21 Words
+323,捕まる,つかまる,arreteeritud olema; kinni püütud olema,～が,Chapter 21 Words
+324,包む,つつむ,ümber panema; katma,～を,Chapter 21 Words
+325,殴る,なぐる,lööma; virutama,～を,Chapter 21 Words
+326,盗む,ぬすむ,varastama; röövima,～を,Chapter 21 Words
+327,貼る,はる,kleepima; (seina peale) panema,"～に (koht), ～を (asi)",Chapter 21 Words
+328,踏む,ふむ,peale astuma,～を,Chapter 21 Words
+329,ふる,ふる,tagasi lükkama; keelduma; maha jätma,～を,Chapter 21 Words
+330,焼く,やく,küpsetama; grillima; kõrvetama,～を,Chapter 21 Words
+331,いじめる,いじめる,kiusama,～を,Chapter 21 Words
+332,着替える,きがえる,riideid vahetama,,Chapter 21 Words
+333,ためる,ためる,raha säästma,～を,Chapter 21 Words
+334,つづける,つづける,jätkama,～を,Chapter 21 Words
+335,ほめる,ほめる,kiitma; komplimente tegema,～を,Chapter 21 Words
+336,間違える,まちがえる,"viga tegema; eksima, vigu tegema",～を,Chapter 21 Words;Chapter 23 Kanji
+337,見つける,みつける,leidma,～を,Chapter 21 Words
+338,準備する,じゅんびする,ette valmistama,,Chapter 21 Words
+339,ばかにする,ばかにする,solvama; lolliks tegema,～を,Chapter 21 Words
+340,びっくりする,びっくりする,üllatunud olema,～に,Chapter 21 Words
+341,昼寝をする,ひるねをする,uinakut tegema,,Chapter 21 Words
+342,連絡する,れんらくする,kontakteeruma,～に (inimene),Chapter 21 Words
+343,信じる,しんじる,"uskuma, usaldama",,Chapter 21 Kanji
+344,舞(ぶ)台,ぶたい,lava,,Chapter 21 Kanji
+345,風邪(ぜ)をひく,かぜをひく,külmetama,,Chapter 21 Kanji
+346,重ねる,かさねる,midagi laduma,～を,Chapter 21 Kanji
+347,重なる,かさなる,laotud olema,～が,Chapter 21 Kanji
+348,計る　NB!量る,はかる　NB!はかる,mõõtma NB! kaaluma,,Chapter 21 Kanji
+349,遅刻(こく)する,ちこくする,hilinema,,Chapter 21 Kanji
+350,配る,くばる,kõigile jagama,,Chapter 21 Kanji
+351,配達(たつ)する,はいたつ(する),"koju tooma, koju vedu",,Chapter 21 Kanji
+352,勝つ,かつ,võitma,～に,Chapter 22 Words
+353,コピーを取る,コピーをとる,koopiat tegema,,Chapter 22 Words
+354,拾う,ひろう,(midagi) üles korjama,～を,Chapter 22 Words
+355,放っておく,ほ(う)っておく,"(kedagi/midagi) üksi jätma, hooletusse jätma",～を,Chapter 22 Words
+356,間に合う,まにあう,õigel ajal jõudma,～に,Chapter 22 Words
+357,育てる,そだてる,kasvatama,～を,Chapter 22 Words
+358,助ける,たすける,"aitama, päästma",～を,Chapter 22 Words
+359,負ける,まける,kaotama (võistlust),～に,Chapter 22 Words
+360,お願いする,おねがいする,abi paluma,～に、～を,Chapter 22 Words
+361,賛成する,さんせいする,nõustama,～に,Chapter 22 Words
+362,失敗する,しっぱいする,ebaõnnestuma,,Chapter 22 Words
+363,徹夜する,てつやする,ööläbi üleval olema,,Chapter 22 Words
+364,反対する,はんたいする,vastanduma; vastu vaidlema,～に,Chapter 22 Words
+365,翻訳する,ほんやくする,tõlkima,～を,Chapter 22 Words
+366,記入する,きにゅう(する),täitma (dokument),,Chapter 22 Kanji
+367,暗(あん)記する,あんき(する),"pähe õppima, meelde jätma",,Chapter 22 Kanji
+368,回す,まわす,midagi keerutama,～を,Chapter 22 Kanji
+369,守る,まもる,midagi/kedagi kaitsma,～を,Chapter 22 Kanji
+370,留守にする,るすにする,mitte kodus olema,～を,Chapter 22 Kanji
+371,期(き)待する,きたい(する),lootuslikult ootama,,Chapter 22 Kanji
+372,招(しょう)待する,しょうたい(する),kutsuma,,Chapter 22 Kanji
+373,残す,のこす,midagi/kedagi järele jätma,～を,Chapter 22 Kanji
+374,残る,のこる,jääma,～が,Chapter 22 Kanji
+375,説明(する),せつめい(する),"selgitama, seletus",,Chapter 22 Kanji
+376,いなくなる,いなくなる,"(keegi) kaob, lahkub",～が,Chapter 23 Words
+377,お世話になる,おせわになる,(kellegi) hoole all olema,,Chapter 23 Words
+378,違う,ちがう,"erinema; vale olema; vale, erinema",～と;～が,Chapter 23 Words;Chapter 23 Kanji
+379,なくなる,なくなる,kadunud olema; kaduma,～が,Chapter 23 Words
+380,気に入る,きにいる,"(miski) meeldib, sobib",～が/を,Chapter 23 Words
+381,悪口を言う,わるぐちをいう,(kellestki) taga rääkima,,Chapter 23 Words
+382,受ける,うける,"tegema (eksamit, intervjuud)",～を,Chapter 23 Words
+383,換える,かえる,"vahetama, muutma",～を,Chapter 23 Words
+384,答える,こたえる,vastama,～に,Chapter 23 Words;Chapter 23 Kanji
+385,離れる,はなれる,(keegi/miski) eraldub; lahkub,～と,Chapter 23 Words
+386,〜顔をする,〜かおをする,"nägema välja (kuri, rõõmus jms)",,Chapter 23 Words
+387,がっかりする,がっかりする,pettunud olema,～に,Chapter 23 Words
+388,我慢する,がまんする,"kannatama, kannatlik olema",～を,Chapter 23 Words
+389,世話をする,せわをする,"hoolt kandma, hoolitsema",,Chapter 23 Words
+390,同情する,どうじょうする,sümpatiseerima,～に,Chapter 23 Words
+391,パンクする,パンクする,(rehv) saab tühjaks,～が,Chapter 23 Words
+392,戻ってくる,もどってくる,(keegi/miski) tuleb tagasi,,Chapter 23 Words
+393,優勝する,ゆうしょうする,"võitma (tiitlit, meistrivõistlusi)",,Chapter 23 Words
+394,激(げき)怒する,げきど(する),"raevutsema, raev",,Chapter 23 Kanji
+395,変える,かえる,midagi muutma,～を,Chapter 23 Kanji
+396,変わる,かわる,muutuma,～が,Chapter 23 Kanji
+397,相談(だん)する,そうだん(する),"arutlema, arutus",,Chapter 23 Kanji
+398,比べる,くらべる,võrdlema,～を; ～に,Chapter 23 Kanji
+399,強調する,きょうちょう(する),"rõhutama, rõhk",,Chapter 23 Kanji
+400,感じる,かんじる,tundma,,Chapter 23 Kanji
+401,感謝(しゃ)する,かんしゃする,"tänulik olema, tänama",,Chapter 23 Kanji

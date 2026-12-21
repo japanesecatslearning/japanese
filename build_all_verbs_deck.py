@@ -36,9 +36,22 @@ def is_verb(kanji: str, reading: str, estonian: str) -> bool:
     if numeral_text or numeral_japanese:
         return False
 
+    false_positive_japanese = bool(re.search(
+        r"^(?:"
+        r"どうして|一人で|二人で|三人で|切手|(?:〜|～)まで|後で|右(?:て|手)|左(?:て|手)|"
+        r"(?:～|〜)について|みんなで|ところで|歩いて|どうやって|早く|手|そして|りょう手|両手|"
+        r"初めて|空手|体いく|(?:〜|～)に代わって(?:〜)?|急いで|乗車|楽しみです|死体|"
+        r"失礼します|自分で|全て|(?:〜|～)以内(?:\(ない\))?|屋内(?:\(ない\))?|比べて|よると|"
+        r"おかげで|どうしよう|それで|大工|無い|舞台|相手|そんなこと(?:\(は\))?ない|"
+        r"家内|国内|思い出|元気でね"
+        r")$",
+        japanese_kanji,
+    ))
+    if false_positive_japanese:
+        return False
+
     clearly_actual_verbs = bool(re.search(
-        r"(?:手伝う|調べる|引っ越す|〜(?:を借りる|を建てる|が建つ|が足りる|を通る|に通う)|"
-        r"に代わって|急いで|比べて)",
+        r"(?:手伝う|調べる|引っ越す|〜(?:を借りる|を建てる|が建つ|が足りる|を通る|に通う))",
         japanese_kanji,
     ))
     if clearly_actual_verbs:
