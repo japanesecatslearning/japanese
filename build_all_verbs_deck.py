@@ -218,14 +218,20 @@ def main() -> None:
                         "sources": f"Chapter {chapter} {deck_type.title()}",
                     })
 
-    deduped: dict[tuple[str, str, str], dict[str, object]] = {}
+    deduped: dict[tuple[str, str], dict[str, object]] = {}
     for card in cards:
-        key = (str(card["kanji"]), str(card["reading"]), str(card["estonian"]))
+        key = (str(card["kanji"]), str(card["reading"]))
         existing = deduped.get(key)
         particles = str(card["particles"])
         if existing is None:
             deduped[key] = {**card, "particles": particles}
             continue
+
+        estonian_meanings = [meaning.strip() for meaning in re.split(r"[;；]", str(existing["estonian"])) if meaning.strip()]
+        estonian = str(card["estonian"]).strip()
+        if estonian and estonian not in estonian_meanings:
+            estonian_meanings.append(estonian)
+        existing["estonian"] = "; ".join(estonian_meanings)
         existing_particles = str(existing["particles"])
         hints = [hint.strip() for hint in re.split(r"[;；]", existing_particles) if hint.strip()]
         for hint in re.split(r"[;；]", particles):
